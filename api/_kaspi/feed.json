@@ -459,7 +459,7 @@
 "model": "Bioderma Sensibio гель 200 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 9830,
+"night": 11720,
 "stock": 29
 },
 {
@@ -595,7 +595,7 @@
 "model": "Bioderma гель Sensibio Eye для области вокруг глаз 15 мл",
 "brand": "bioderma",
 "day": 8400,
-"night": 7390,
+"night": 8350,
 "stock": 4,
 "pool": "132481168_343538194"
 },
@@ -811,7 +811,7 @@
 "model": "Bioderma крем Hydrabio Riche для лица 40 мл",
 "brand": "Bioderma",
 "day": 15400,
-"night": 13166,
+"night": 15350,
 "stock": 4
 },
 {
@@ -1316,7 +1316,7 @@
 "model": "Bioderma Sensibio H2O Eye мицеллярная вода 125 мл",
 "brand": "Bioderma",
 "day": 8700,
-"night": 8050,
+"night": 8650,
 "stock": 1
 },
 {
@@ -1557,7 +1557,7 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 8907,
+"night": 9400,
 "stock": 4,
 "pool": "104596412_814862873"
 },
@@ -1566,7 +1566,7 @@
 "model": "Bioderma Sensibio Riche Насыщенный успокаивающий крем для сухой и чувствительной кожи 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 8090,
+"night": 9310,
 "stock": 4,
 "pool": "104596412_814862873"
 },
