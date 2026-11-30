@@ -961,6 +961,13 @@ a {
   white-space: nowrap;
 }
 
+.announce-item-promo {
+  font-weight: 800;
+  color: #fff6c9;
+  white-space: normal;
+  text-align: center;
+}
+
 .announce-item-soon {
   font-style: italic;
   font-weight: 800;
