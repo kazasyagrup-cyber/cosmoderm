@@ -36,7 +36,7 @@
 "model": "Bioderma ABCDERM Интенсив крем для тела 75 г",
 "brand": "Bioderma",
 "day": 9400,
-"night": 8090,
+"night": 9400,
 "stock": 2,
 "pool": "101924408_911316498"
 },
@@ -69,7 +69,7 @@
 "model": "Bioderma тоник Sebium 200 мл",
 "brand": "Bioderma",
 "day": 16900,
-"night": 14100,
+"night": 16900,
 "stock": 19,
 "pool": "17700783_659590"
 },
@@ -285,7 +285,7 @@
 "model": "Bioderma Sensibio, мицеллярное очищающее масло, 150 мл масло-пенка 150 мл",
 "brand": "Bioderma",
 "day": 11500,
-"night": 9550,
+"night": 11500,
 "stock": 1,
 "pool": "116776904_785370437"
 },
@@ -854,7 +854,7 @@
 "model": "Bioderma Hydrabio гель 400 мл",
 "brand": "Bioderma",
 "day": 14400,
-"night": 12350,
+"night": 14400,
 "stock": 4,
 "pool": "147974357_15383076"
 },
@@ -863,7 +863,7 @@
 "model": "Bioderma Hydrabio Gel Moussant гель 400 мл",
 "brand": "Bioderma",
 "day": 14400,
-"night": 12350,
+"night": 14400,
 "stock": 4,
 "pool": "147974357_15383076"
 },
@@ -1361,7 +1361,7 @@
 "model": "Bioderma Sénsidio H2O мицеллярная вода 500 мл",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9200,
+"night": 11000,
 "stock": 9,
 "pool": "21900212_15383076"
 },
@@ -1402,7 +1402,7 @@
 "model": "Bioderma Sensibio tonique эмульсия 250 мл",
 "brand": "Bioderma",
 "day": 8400,
-"night": 7390,
+"night": 8400,
 "stock": 4,
 "pool": "102400298_15383076"
 },
@@ -1620,7 +1620,7 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9349,
+"night": 9298,
 "stock": 4,
 "pool": "104596412_814862873"
 },
@@ -2408,7 +2408,7 @@
 "model": "Bioderma Atoderm бальзам PP 200мл бальзам д/тела бальзам для тела 200 г",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9480,
+"night": 11400,
 "stock": 0,
 "pool": "113153137_15383076"
 },
@@ -3095,7 +3095,7 @@
 "model": "Bioderma Очищающий гель Sébium Gel Moussant идеальный баланс чистоты и свежести гель 100 мл",
 "brand": "Bioderma",
 "day": 5900,
-"night": 4990,
+"night": 5900,
 "stock": 0,
 "pool": "3401353791220"
 },
@@ -3104,7 +3104,7 @@
 "model": "Bioderma Sebium Moussant гель 100 мл",
 "brand": "Bioderma",
 "day": 5900,
-"night": 4990,
+"night": 5900,
 "stock": 0,
 "pool": "3401353791220"
 },
