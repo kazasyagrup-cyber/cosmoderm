@@ -32,6 +32,15 @@
 "stock": 2
 },
 {
+"sku": "149551642_15383076",
+"model": "Bioderma ABCDERM Интенсив крем для тела 75 г",
+"brand": "Bioderma",
+"day": 9400,
+"night": 8090,
+"stock": 2,
+"pool": "101924408_911316498"
+},
+{
 "sku": "17601073_15383076",
 "model": "Bioderma бальзам Atoderm Intensive для лица и тела 200 мл",
 "brand": "bioderma",
@@ -54,6 +63,15 @@
 "day": 16900,
 "night": 14100,
 "stock": 19
+},
+{
+"sku": "168937926_15383076",
+"model": "Bioderma тоник Sebium 200 мл",
+"brand": "Bioderma",
+"day": 16900,
+"night": 14100,
+"stock": 19,
+"pool": "17700783_659590"
 },
 {
 "sku": "100943775_689040958",
@@ -261,6 +279,15 @@
 "day": 11500,
 "night": 9550,
 "stock": 1
+},
+{
+"sku": "141098340_15383076",
+"model": "Bioderma Sensibio, мицеллярное очищающее масло, 150 мл масло-пенка 150 мл",
+"brand": "Bioderma",
+"day": 11500,
+"night": 9550,
+"stock": 1,
+"pool": "116776904_785370437"
 },
 {
 "sku": "17600099_319895",
@@ -823,6 +850,24 @@
 "stock": 4
 },
 {
+"sku": "168937462_15383076",
+"model": "Bioderma Hydrabio гель 400 мл",
+"brand": "Bioderma",
+"day": 14400,
+"night": 12350,
+"stock": 4,
+"pool": "147974357_15383076"
+},
+{
+"sku": "185552479_15383076",
+"model": "Bioderma Hydrabio Gel Moussant гель 400 мл",
+"brand": "Bioderma",
+"day": 14400,
+"night": 12350,
+"stock": 4,
+"pool": "147974357_15383076"
+},
+{
 "sku": "21900205_15383076",
 "model": "Bioderma Hydrabio H2O мицеллярная вода 100 мл",
 "brand": "Bioderma",
@@ -1312,6 +1357,15 @@
 "stock": 9
 },
 {
+"sku": "173999679_15383076",
+"model": "Bioderma Sénsidio H2O мицеллярная вода 500 мл",
+"brand": "Bioderma",
+"day": 11000,
+"night": 9200,
+"stock": 9,
+"pool": "21900212_15383076"
+},
+{
 "sku": "116776903_15383076",
 "model": "Bioderma Sensibio H2O Eye мицеллярная вода 125 мл",
 "brand": "Bioderma",
@@ -1342,6 +1396,15 @@
 "day": 8400,
 "night": 7390,
 "stock": 4
+},
+{
+"sku": "157526560_15383076",
+"model": "Bioderma Sensibio tonique эмульсия 250 мл",
+"brand": "Bioderma",
+"day": 8400,
+"night": 7390,
+"stock": 4,
+"pool": "102400298_15383076"
 },
 {
 "sku": "17600095_15383076",
@@ -2341,6 +2404,15 @@
 "stock": 0
 },
 {
+"sku": "121463307_15383076",
+"model": "Bioderma Atoderm бальзам PP 200мл бальзам д/тела бальзам для тела 200 г",
+"brand": "Bioderma",
+"day": 11400,
+"night": 9480,
+"stock": 0,
+"pool": "113153137_15383076"
+},
+{
 "sku": "148040259_15383076",
 "model": "Bioderma Atoderm PP Baume 500 бальзам для тела 500 мл",
 "brand": "Bioderma",
@@ -2544,6 +2616,42 @@
 "day": 12900,
 "night": 12900,
 "stock": 0
+},
+{
+"sku": "105519366_15383076",
+"model": "Bioderma эмульсия Photoderm SPF100 для лица 40 мл",
+"brand": "Bioderma",
+"day": 12900,
+"night": 12900,
+"stock": 0,
+"pool": "17600362_15383076"
+},
+{
+"sku": "143144528_15383076",
+"model": "Bioderma флюид Photoderm солнцезащитный флюид 40 мл SPF100 для лица 40 мл",
+"brand": "Bioderma",
+"day": 12900,
+"night": 12900,
+"stock": 0,
+"pool": "17600362_15383076"
+},
+{
+"sku": "117992582_15383076",
+"model": "Bioderma флюид Photoderm Max SPF100 для лица, для зоны декольте 40 мл",
+"brand": "Bioderma",
+"day": 12900,
+"night": 12900,
+"stock": 0,
+"pool": "17600362_15383076"
+},
+{
+"sku": "119820392_15383076",
+"model": "Bioderma флюид Photoderm Max SPF100 Cолнцезащитный для лица 40 мл",
+"brand": "Bioderma",
+"day": 12900,
+"night": 12900,
+"stock": 0,
+"pool": "17600362_15383076"
 },
 {
 "sku": "119283744_15383076",
@@ -2915,6 +3023,24 @@
 "stock": 0
 },
 {
+"sku": "180242057_15383076",
+"model": "Bioderma гоммаж Sebium 75 мл",
+"brand": "Bioderma",
+"day": 8400,
+"night": 8400,
+"stock": 0,
+"pool": "182709746_15383076"
+},
+{
+"sku": "187783859_15383076",
+"model": "Bioderma скраб Sebium Gommant 75 мл",
+"brand": "Bioderma",
+"day": 8400,
+"night": 8400,
+"stock": 0,
+"pool": "182709746_15383076"
+},
+{
 "sku": "147824749_15383076",
 "model": "Bioderma Photoderm XDEFENSE Ultra-Fluid SPF 50+ светлый тон 40 мл",
 "brand": "Bioderma",
@@ -2939,6 +3065,15 @@
 "stock": 0
 },
 {
+"sku": "187783854_15383076",
+"model": "Bioderma Atoderm AD Intensive Baume бальзам для тела 400 мл",
+"brand": "Bioderma",
+"day": 19900,
+"night": 19900,
+"stock": 0,
+"pool": "3701129801383"
+},
+{
 "sku": "3701129804414",
 "model": "Bioderma Photoderm M SPF 50+ светлый оттенок 40 мл",
 "brand": "Bioderma",
@@ -2954,6 +3089,24 @@
 "night": 4990,
 "sabit_gece": true,
 "stock": 0
+},
+{
+"sku": "171803767_15383076",
+"model": "Bioderma Очищающий гель Sébium Gel Moussant идеальный баланс чистоты и свежести гель 100 мл",
+"brand": "Bioderma",
+"day": 5900,
+"night": 4990,
+"stock": 0,
+"pool": "3401353791220"
+},
+{
+"sku": "106029905_15383076",
+"model": "Bioderma Sebium Moussant гель 100 мл",
+"brand": "Bioderma",
+"day": 5900,
+"night": 4990,
+"stock": 0,
+"pool": "3401353791220"
 },
 {
 "sku": "172944878_15383076",
