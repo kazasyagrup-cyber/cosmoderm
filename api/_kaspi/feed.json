@@ -486,7 +486,7 @@
 "model": "Bioderma Sensibio гель 200 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 9830,
+"night": 9990,
 "stock": 29
 },
 {
@@ -894,8 +894,8 @@
 "sku": "118001624_15383076",
 "model": "Маска для лица Institut Esthederm крем Intensive Propolis + Kaolin 75 мл",
 "brand": "Institut Esthederm",
-"day": 15150,
-"night": 15150,
+"day": 18400,
+"night": 18400,
 "stock": 1
 },
 {
@@ -910,8 +910,8 @@
 "sku": "17600040_15383076",
 "model": "Institut Esthederm увлажняющий крем для лица Intensive Hyaluronic Cream 50 мл",
 "brand": "Institut Esthederm",
-"day": 22880,
-"night": 22880,
+"day": 28600,
+"night": 28600,
 "stock": 1
 },
 {
@@ -934,8 +934,8 @@
 "sku": "159738165_15383076",
 "model": "Маска для лица Institut Esthederm крем 3461020002998 50 мл",
 "brand": "Institut Esthederm",
-"day": 18290,
-"night": 18290,
+"day": 18590,
+"night": 18590,
 "stock": 1
 },
 {
@@ -974,8 +974,8 @@
 "sku": "17600041_15383076",
 "model": "Institut Esthederm крем Intensive Retinol для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 19440,
-"night": 19440,
+"day": 24300,
+"night": 24300,
 "stock": 1
 },
 {
@@ -990,8 +990,8 @@
 "sku": "117138823_15383076",
 "model": "Institut Esthederm сыворотка Intensive Spiruline для лица 30 мл",
 "brand": "Institut Esthederm",
-"day": 15010,
-"night": 15010,
+"day": 18200,
+"night": 18200,
 "stock": 1
 },
 {
@@ -1039,8 +1039,8 @@
 "sku": "133397321_15383076",
 "model": "Маска для лица Institut Esthederm крем Osmoclean маска гуммирующая осветляющая 75мл 75 мл",
 "brand": "Institut Esthederm",
-"day": 14730,
-"night": 14730,
+"day": 17800,
+"night": 17800,
 "stock": 1
 },
 {
@@ -1246,7 +1246,7 @@
 "model": "Bioderma Sebium Moussant гель 45 мл",
 "brand": "Bioderma",
 "day": 4056,
-"night": 3870,
+"night": 4056,
 "stock": 4
 },
 {
@@ -1370,7 +1370,7 @@
 "model": "Bioderma Sensibio H2O Eye мицеллярная вода 125 мл",
 "brand": "Bioderma",
 "day": 8700,
-"night": 7600,
+"night": 8050,
 "stock": 1
 },
 {
@@ -1491,7 +1491,7 @@
 "model": "Bioderma Atoderm крем для лица 200 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 8594,
+"night": 8849,
 "stock": 14,
 "pool": "182626"
 },
@@ -1629,7 +1629,7 @@
 "model": "Bioderma Sensibio Riche Насыщенный успокаивающий крем для сухой и чувствительной кожи 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9310,
+"night": 9312,
 "stock": 4,
 "pool": "104596412_814862873"
 },
@@ -1718,7 +1718,7 @@
 "model": "Bioderma Sensibio gel гель-мусс 200 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 9830,
+"night": 9990,
 "stock": 29,
 "pool": "21900355_139862"
 },
@@ -1862,7 +1862,7 @@
 "model": "Bioderma Atoderm, Main & Ongles, ультрапитательный крем, 50 мл крем для рук 50 г",
 "brand": "Bioderma",
 "day": 4400,
-"night": 4158,
+"night": 4400,
 "stock": 4,
 "pool": "17600922_15383076"
 },
@@ -2475,8 +2475,8 @@
 "sku": "117138798_15383076",
 "model": "Institut Esthederm сыворотка Intensive Pro-Collagen+ для лица 30 мл",
 "brand": "Institut Esthederm",
-"day": 16780,
-"night": 16780,
+"day": 18500,
+"night": 18500,
 "stock": 0
 },
 {
