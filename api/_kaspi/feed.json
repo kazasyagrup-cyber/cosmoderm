@@ -1063,16 +1063,17 @@
 "sku": "118002388_15383076",
 "model": "Institut Esthederm Calming молочко 400 мл",
 "brand": "Institut Esthederm",
-"day": 21800,
-"night": 17520,
-"stock": 1
+"day": 16300,
+"night": 16300,
+"stock": 1,
+"sabit_gece": true
 },
 {
 "sku": "152687515_15383076",
 "model": "Institut Esthederm Calming молочко 400 мл",
 "brand": "Institut Esthederm",
-"day": 21800,
-"night": 21800,
+"day": 17440,
+"night": 17440,
 "stock": 1,
 "pool": "118002388_15383076"
 },
