@@ -310,7 +310,7 @@
 "model": "Bioderma Atoderm Ultra-Gentle гель 1000",
 "brand": "bioderma",
 "day": 18400,
-"night": 15150,
+"night": 15640,
 "stock": 4
 },
 {
@@ -804,8 +804,8 @@
 "sku": "165068339_15383076",
 "model": "Institut Esthederm крем EXCELLAGE NT Антивозрастной крем для кожи вокруг глаз 15 мл для области вокруг глаз 15 мл",
 "brand": "Institut Esthederm",
-"day": 31200,
-"night": 31200,
+"day": 39000,
+"night": 39000,
 "stock": 1
 },
 {
@@ -902,8 +902,8 @@
 "sku": "103548511_15383076",
 "model": "Institut Esthederm сыворотка Intensive Aha Peel Concentrated Serum для лица 30 мл",
 "brand": "Institut Esthederm",
-"day": 16750,
-"night": 16750,
+"day": 19400,
+"night": 19400,
 "stock": 1
 },
 {
@@ -926,8 +926,8 @@
 "sku": "17700009_15383076",
 "model": "Institut Esthederm Intensive Hyaluronic Serum сыворотка 30 мл",
 "brand": "Institut Esthederm",
-"day": 18560,
-"night": 18560,
+"day": 23200,
+"night": 23200,
 "stock": 1
 },
 {
@@ -942,8 +942,8 @@
 "sku": "117376301_15383076",
 "model": "Institut Esthederm крем Intensive Pro-Collagen+ для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 22340,
-"night": 22340,
+"day": 26900,
+"night": 26900,
 "stock": 1
 },
 {
@@ -1023,16 +1023,16 @@
 "sku": "165068330_15383076",
 "model": "Institut Esthederm крем INTO REPAIR Солнцезащитный крем против морщин SPF50+ 50 мл для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 22400,
-"night": 22400,
+"day": 28000,
+"night": 28000,
 "stock": 1
 },
 {
 "sku": "118002292_15383076",
 "model": "Institut Esthederm гель LIFT GEL SOIN LISSANT CTR DES YEUX для области вокруг глаз 15 мл",
 "brand": "Institut Esthederm",
-"day": 16890,
-"night": 16890,
+"day": 20900,
+"night": 20900,
 "stock": 1
 },
 {
@@ -1072,8 +1072,8 @@
 "sku": "152687515_15383076",
 "model": "Institut Esthederm Calming молочко 400 мл",
 "brand": "Institut Esthederm",
-"day": 17440,
-"night": 17440,
+"day": 21800,
+"night": 21800,
 "stock": 1,
 "pool": "118002388_15383076"
 },
@@ -1089,8 +1089,8 @@
 "sku": "117138793_15383076",
 "model": "Institut Esthederm лосьон OsmoClean 400 мл",
 "brand": "Institut Esthederm",
-"day": 15150,
-"night": 15150,
+"day": 18400,
+"night": 18400,
 "stock": 1
 },
 {
@@ -1105,8 +1105,8 @@
 "sku": "119989586_15383076",
 "model": "Institut Esthederm крем PHOTO REVERSE SPF50+ Осветляющий крем при пигментаций для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 22640,
-"night": 22640,
+"day": 28300,
+"night": 28300,
 "stock": 1
 },
 {
@@ -1247,7 +1247,7 @@
 "model": "Bioderma Sebium Moussant гель 45 мл",
 "brand": "Bioderma",
 "day": 4056,
-"night": 4056,
+"night": 3950,
 "stock": 4
 },
 {
@@ -1371,7 +1371,7 @@
 "model": "Bioderma Sensibio H2O Eye мицеллярная вода 125 мл",
 "brand": "Bioderma",
 "day": 8700,
-"night": 8050,
+"night": 8649,
 "stock": 1
 },
 {
@@ -2735,8 +2735,8 @@
 "sku": "117633403_15383076",
 "model": "Bioderma Atoderm Масло для душа 1л + Бальзам 200мл для сухой атопичной кожей набор для тела унисекс",
 "brand": "Bioderma",
-"day": 31300,
-"night": 31300,
+"day": 29900,
+"night": 29900,
 "stock": 0,
 "set_resmi": true
 },
@@ -2762,8 +2762,8 @@
 "sku": "132750680_15383076",
 "model": "Bioderma Pigmentbio H2O 250мл + Sensibio H2O 250мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 19145,
-"night": 19145,
+"day": 19140,
+"night": 19140,
 "stock": 0,
 "set_resmi": true
 },
@@ -2771,8 +2771,8 @@
 "sku": "117633502_15383076",
 "model": "Bioderma Pigmentbio Мицеллярка 250мл +Крем с SPF50+40мл набор по уходу за лицом для женщин",
 "brand": "Bioderma",
-"day": 30869,
-"night": 30869,
+"day": 20900,
+"night": 20900,
 "stock": 0,
 "set_resmi": true
 },
@@ -2853,8 +2853,8 @@
 "sku": "123212418_15383076",
 "model": "Bioderma Sensibio AR BB SPF30+ крем + H2O AR мицеллярная вода набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 19261,
-"night": 19261,
+"day": 16500,
+"night": 16500,
 "stock": 0,
 "set_resmi": true
 },
@@ -2862,8 +2862,8 @@
 "sku": "132805485_15383076",
 "model": "Bioderma Sensibio AR+ BI serum 30 мл + Sensibio AR+ крем 40мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 29650,
-"night": 29650,
+"day": 24590,
+"night": 24590,
 "stock": 0,
 "set_resmi": true
 },
@@ -2880,8 +2880,8 @@
 "sku": "123233876_15383076",
 "model": "Bioderma Sensibio Defensive Serum сыворотка 30мл + Gel Moussant гель 200мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 31259,
-"night": 31259,
+"day": 21000,
+"night": 21000,
 "stock": 0,
 "set_resmi": true
 },
@@ -2986,14 +2986,15 @@
 "day": 20394,
 "night": 20394,
 "stock": 0,
-"set_resmi": true
+"set_resmi": true,
+"satis_disi": true
 },
 {
 "sku": "171186480_15383076",
 "model": "Bioderma Ночной набор для зрелой кожи Pigmentbio Night Renewer 50 мл + Foaming Cream 200 мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 32412,
-"night": 32412,
+"day": 26000,
+"night": 26000,
 "stock": 0,
 "set_resmi": true
 },
