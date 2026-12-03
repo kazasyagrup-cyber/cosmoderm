@@ -310,7 +310,7 @@
 "model": "Bioderma Atoderm Ultra-Gentle гель 1000",
 "brand": "bioderma",
 "day": 18400,
-"night": 18096,
+"night": 18045,
 "stock": 4
 },
 {
@@ -716,7 +716,7 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9480,
+"night": 11016,
 "stock": 4
 },
 {
@@ -1371,7 +1371,7 @@
 "model": "Bioderma Sensibio H2O Eye мицеллярная вода 125 мл",
 "brand": "Bioderma",
 "day": 8700,
-"night": 8445,
+"night": 8394,
 "stock": 1
 },
 {
@@ -1621,7 +1621,7 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9145,
+"night": 9094,
 "stock": 4,
 "pool": "104596412_814862873"
 },
