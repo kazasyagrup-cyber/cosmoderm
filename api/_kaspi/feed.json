@@ -3124,6 +3124,69 @@
 "day": 9900,
 "night": 9900,
 "stock": 0
+},
+{
+"sku": "171259644_15383076",
+"model": "Bioderma Sensibio гель-мусс 200 мл",
+"brand": "Bioderma",
+"day": 11900,
+"night": 11900,
+"stock": 0,
+"pool": "3701129812037"
+},
+{
+"sku": "167061646_15383076",
+"model": "Bioderma sensibio gel ( ПОТЕРТОСТИ НА ФЛАКОНЕ ) гель 200 мл",
+"brand": "Bioderma",
+"day": 11900,
+"night": 11900,
+"stock": 0,
+"pool": "3701129812037"
+},
+{
+"sku": "148942472_15383076",
+"model": "Institut Esthederm крем Intensive Pro Collagen Crème для лица 50 мл",
+"brand": "Institut Esthederm",
+"day": 26900,
+"night": 26900,
+"stock": 0,
+"pool": "3461020002035"
+},
+{
+"sku": "118002045_15383076",
+"model": "Маска для лица Institut Esthederm крем Intensive Hyaluronic 75 мл",
+"brand": "Institut Esthederm",
+"day": 18590,
+"night": 18590,
+"stock": 0,
+"pool": "3461020002998"
+},
+{
+"sku": "106161544_15383076",
+"model": "Маска для лица Institut Esthederm крем Intensive Hyaluronic Mask 75 мл",
+"brand": "Institut Esthederm",
+"day": 18590,
+"night": 18590,
+"stock": 0,
+"pool": "3461020002998"
+},
+{
+"sku": "122097461_15383076",
+"model": "Bioderma Cicabio + крем для тела 40 мл",
+"brand": "Bioderma",
+"day": 8900,
+"night": 8900,
+"stock": 0,
+"pool": "3701129810095"
+},
+{
+"sku": "168904165_15383076",
+"model": "Bioderma Crealine гель 500 мл",
+"brand": "Bioderma",
+"day": 15900,
+"night": 15900,
+"stock": 0,
+"pool": "3701129800843"
 }
 ],
 "night_start_ms": 1791550800000,
