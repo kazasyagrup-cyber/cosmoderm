@@ -2690,17 +2690,17 @@
 "sku": "117633414_15383076",
 "model": "Atoderm Crème ultra 500 + Atoderm gel douche 100",
 "brand": "Bioderma",
-"day": 17800,
-"night": 17800,
+"day": 16160,
+"night": 16160,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "117616689_15383076",
 "model": "Bioderma ABCDerm Гель 1л + Atoderm Крем Ультра 200мл набор уходовой косметики для детей",
 "brand": "Bioderma",
-"day": 22100,
-"night": 22100,
+"day": 21020,
+"night": 21020,
 "stock": 0,
 "sabit_gece": true
 },
@@ -2708,304 +2708,304 @@
 "sku": "123242508_15383076",
 "model": "Bioderma Atoderm Creme Ultra крем 200мл + Гель для душа 200мл набор для тела унисекс",
 "brand": "Bioderma",
-"day": 13702,
-"night": 13702,
+"day": 13710,
+"night": 13710,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "140215400_15383076",
 "model": "Bioderma Atoderm Mains & Ongles 50 мл + Photoderm Gel-Crème Après-Soleil 200 мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 14249,
-"night": 14249,
+"day": 12040,
+"night": 12040,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "132685992_15383076",
 "model": "Bioderma Atoderm gel douche 100мл + Sensibio H2Oм 250мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 13300,
-"night": 13300,
+"day": 12410,
+"night": 12410,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "117633403_15383076",
 "model": "Bioderma Atoderm Масло для душа 1л + Бальзам 200мл для сухой атопичной кожей набор для тела унисекс",
 "brand": "Bioderma",
-"day": 29900,
-"night": 29900,
+"day": 29630,
+"night": 29630,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "132802926_15383076",
 "model": "Bioderma Bioderma Sensibio AR+ крем 40мл + Sensibio AR+мицеллярный гель 250мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 15900,
-"night": 15900,
+"day": 18780,
+"night": 18780,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "117617722_15383076",
 "model": "Bioderma Hydrabio Крем 50мл + Мицеллярка 100мл набор по уходу за лицом для женщин",
 "brand": "Bioderma",
-"day": 19973,
-"night": 19973,
+"day": 17350,
+"night": 17350,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "132750680_15383076",
 "model": "Bioderma Pigmentbio H2O 250мл + Sensibio H2O 250мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 19140,
-"night": 19140,
+"day": 14660,
+"night": 14660,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "117633502_15383076",
 "model": "Bioderma Pigmentbio Мицеллярка 250мл +Крем с SPF50+40мл набор по уходу за лицом для женщин",
 "brand": "Bioderma",
-"day": 20900,
-"night": 20900,
+"day": 22220,
+"night": 22220,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "182713602_15383076",
 "model": "Bioderma SENSIBIO Мицелярная вода 250 мл + SENSIBIO EYE набор по уходу за лицом для женщин",
 "brand": "Bioderma",
-"day": 12835,
-"night": 12835,
+"day": 14660,
+"night": 14660,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "171186457_15383076",
 "model": "Bioderma SOS Набор для чувствительной кожи Sensibio AR+SOS спрей 70 мл + Sensibio h2o 250 мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 14137,
-"night": 14137,
+"day": 16530,
+"night": 16530,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "129592741_15383076",
 "model": "Bioderma Sebium H2O мицеллярная вода 2 шт по 500 мл",
 "brand": "Bioderma",
-"day": 16050,
-"night": 16050,
+"day": 18930,
+"night": 18930,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "117619467_15383076",
 "model": "Bioderma Sebium Mat Control 30мл + Мицеллярка 100мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 13860,
-"night": 13860,
+"day": 13990,
+"night": 13990,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "132686845_15383076",
 "model": "Bioderma Sebium Pore Refiner 30мл + Sebium H2O 100мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 12180,
-"night": 12180,
+"day": 13990,
+"night": 13990,
 "stock": 0,
-"set_resmi": true,
-"satis_disi": true
+"satis_disi": true,
+"sabit_gece": true
 },
 {
 "sku": "123237128_15383076",
 "model": "Bioderma Sebium Sensitive крем 30мл + H2O мицеллярная вода 250мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 15554,
-"night": 15554,
+"day": 16530,
+"night": 16530,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "123237109_15383076",
 "model": "Bioderma Sebium Serum сыворотка 30мл + H2O мицеллярная вода 250мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 20661,
-"night": 20661,
+"day": 21770,
+"night": 21770,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "117633482_15383076",
 "model": "Bioderma Sebium Гель Актив для умывания 200мл + Керато 30мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 19845,
-"night": 19845,
+"day": 21770,
+"night": 21770,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "123212418_15383076",
 "model": "Bioderma Sensibio AR BB SPF30+ крем + H2O AR мицеллярная вода набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 16500,
-"night": 16500,
+"day": 19750,
+"night": 19750,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "132805485_15383076",
 "model": "Bioderma Sensibio AR+ BI serum 30 мл + Sensibio AR+ крем 40мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 24590,
-"night": 24590,
+"day": 24390,
+"night": 24390,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "123236177_15383076",
 "model": "Bioderma Sensibio Defensive Rich крем 40мл + H2O мицеллярная вода 250мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 18211,
-"night": 18211,
+"day": 15410,
+"night": 15410,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "123233876_15383076",
 "model": "Bioderma Sensibio Defensive Serum сыворотка 30мл + Gel Moussant гель 200мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 21000,
-"night": 21000,
+"day": 23340,
+"night": 23340,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "123237062_15383076",
 "model": "Bioderma Sensibio Difensive Rich крем 40мл + Gel Moussant гель 200мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 22698,
-"night": 22698,
+"day": 18400,
+"night": 18400,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "123233823_15383076",
 "model": "Bioderma Sensibio Forte крем 40мл + Gel Moussant гель для умывания 200мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 22503,
-"night": 22503,
+"day": 18030,
+"night": 18030,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "123232632_15383076",
 "model": "Bioderma Sensibio Gel Moussant гель 200мл + H2O мицеллярная вода 250мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 15840,
-"night": 15840,
+"day": 17280,
+"night": 17280,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "132746959_15383076",
 "model": "Bioderma Sensibio gel 500мл + Sensibio Eye+ гель для контура глаз 15мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 25019,
-"night": 25019,
+"day": 20650,
+"night": 20650,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "132688604_15383076",
 "model": "Bioderma Sensibio tonique + Sensibio Eye+ гель для контура глаз набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 16706,
-"night": 16706,
+"day": 15030,
+"night": 15030,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "171186414_15383076",
 "model": "Bioderma Набор SEBIUM Global крем от высыпаний 30 мл + H2O Мицеллярная вода для жирной и проблемной кожи 250 мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 14137,
-"night": 14137,
+"day": 16530,
+"night": 16530,
 "stock": 0,
-"set_resmi": true,
-"satis_disi": true
+"satis_disi": true,
+"sabit_gece": true
 },
 {
 "sku": "171186493_15383076",
 "model": "Bioderma Набор SEBIUM Kerato+ Гель-крем от акне и высыпаний 30 мл + H2O Мицеллярная вода для жирной и проблемной кожи 250 мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 18029,
-"night": 18029,
+"day": 18780,
+"night": 18780,
 "stock": 0,
-"set_resmi": true,
-"satis_disi": true
+"satis_disi": true,
+"sabit_gece": true
 },
 {
 "sku": "171186503_15383076",
 "model": "Bioderma Набор SEBIUM Kerato+Body Спрей для тела от акне 150 мл + H2O Мицеллярная вода для жирной и проблемной кожи 250 мл набор для тела унисекс",
 "brand": "Bioderma",
-"day": 24124,
-"night": 24124,
+"day": 22290,
+"night": 22290,
 "stock": 0,
-"set_resmi": true,
-"satis_disi": true
+"satis_disi": true,
+"sabit_gece": true
 },
 {
 "sku": "171186487_15383076",
 "model": "Bioderma Набор SEBIUM Lotion Лосьон-тоник для лица 200 мл + Pore Refiner крем корректирующий поры 30 мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 21919,
-"night": 21919,
+"day": 23270,
+"night": 23270,
 "stock": 0,
-"set_resmi": true,
-"satis_disi": true
+"satis_disi": true,
+"sabit_gece": true
 },
 {
 "sku": "182711629_15383076",
 "model": "Bioderma Набор Выгодный уход ATODERM BAUME LEVRES T15ML + ATODERM STICK 4GR набор для тела для женщин",
 "brand": "Bioderma",
-"day": 8746,
-"night": 8746,
+"day": 11140,
+"night": 11140,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "171186474_15383076",
 "model": "Bioderma Набор для реактивной чувствительной кожи AR-BI Serum 30 мл + SENSIBIO H2O 250 мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 20394,
-"night": 20394,
+"day": 21770,
+"night": 21770,
 "stock": 0,
-"set_resmi": true,
-"satis_disi": true
+"satis_disi": true,
+"sabit_gece": true
 },
 {
 "sku": "171186480_15383076",
 "model": "Bioderma Ночной набор для зрелой кожи Pigmentbio Night Renewer 50 мл + Foaming Cream 200 мл набор по уходу за лицом унисекс",
 "brand": "Bioderma",
-"day": 26000,
-"night": 26000,
+"day": 28210,
+"night": 28210,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "182528195_15383076",
 "model": "Bioderma крем ATODERM крем ультра 500мл+200мл для лица, для зоны декольте 700 мл",
 "brand": "Bioderma",
-"day": 17440,
-"night": 17440,
+"day": 18780,
+"night": 18780,
 "stock": 0,
-"set_resmi": true
+"sabit_gece": true
 },
 {
 "sku": "3461020017831",
@@ -3195,6 +3195,114 @@
 "day": 6400,
 "night": 6400,
 "stock": 0
+},
+{
+"sku": "129592742_15383076",
+"model": "Bioderma Sensibio H2O мицеллярная вода 2 шт по 500 мл",
+"brand": "Bioderma",
+"day": 18930,
+"night": 18930,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "129542550_15383076",
+"model": "Bioderma Hydrabio H2O мицеллярная вода 2 шт по 500 мл",
+"brand": "Bioderma",
+"day": 18930,
+"night": 18930,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "130415219_15383076",
+"model": "Bioderma Sebium H2O (250млх2шт) мицеллярная вода 500 мл",
+"brand": "Bioderma",
+"day": 14290,
+"night": 14290,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "166557362_15383076",
+"model": "Bioderma Sebium Kerato+Body Спрей + sebium gel moussant actif 45мл",
+"brand": "Bioderma",
+"day": 20040,
+"night": 20040,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "182712395_15383076",
+"model": "Bioderma Набор Выгодный дуэт SEBIUM GEL MOUSSANT FP 400ML х 2",
+"brand": "Bioderma",
+"day": 24770,
+"night": 24770,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "181664377_15383076",
+"model": "Bioderma Bioderma Sebium очищающий гель 400 мл (1+1) гель 400 мл",
+"brand": "Bioderma",
+"day": 24770,
+"night": 24770,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "144851609_15383076",
+"model": "Bioderma Atoderm крем ультра 200мл + Sensibio H2O 250мл",
+"brand": "Bioderma",
+"day": 15030,
+"night": 15030,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "182713287_15383076",
+"model": "Bioderma Набор Выгодный уход ATODERM MAINS & ONGLES T50ML + ATODERM STICK 4GR",
+"brand": "Bioderma",
+"day": 8960,
+"night": 8960,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "183418053_15383076",
+"model": "Bioderma Atoderm крем питательный для сухой кожи 500мл (1+1) крем для тела 2 шт по 500 мл",
+"brand": "Bioderma",
+"day": 21770,
+"night": 21770,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "131779464_15383076",
+"model": "Bioderma ABCDERM GEL 1Л + ABCDERM change intensif",
+"brand": "Bioderma",
+"day": 21400,
+"night": 21400,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "183978734_15383076",
+"model": "Bioderma бальзам Atoderm Stick Duopack 8 г",
+"brand": "Bioderma",
+"day": 9710,
+"night": 9710,
+"stock": 0,
+"sabit_gece": true
+},
+{
+"sku": "183980776_15383076",
+"model": "Bioderma бальзам Atoderm Baume Levres Duopack 30 мл",
+"brand": "Bioderma",
+"day": 11740,
+"night": 11740,
+"stock": 0,
+"sabit_gece": true
 }
 ],
 "night_start_ms": 1791550800000,
