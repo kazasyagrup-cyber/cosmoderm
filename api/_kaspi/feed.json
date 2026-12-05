@@ -3187,8 +3187,16 @@
 "night": 15900,
 "stock": 0,
 "pool": "3701129800843"
+},
+{
+"sku": "3701129800850",
+"model": "Bioderma Sensibio Gel Moussant гель-мусс 100 мл",
+"brand": "Bioderma",
+"day": 6400,
+"night": 6400,
+"stock": 0
 }
 ],
 "night_start_ms": 1791550800000,
 "gece_tum_gun_bit": "2026-12-01T00:00:00+05:00"
-}
+}
