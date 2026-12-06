@@ -52,9 +52,13 @@ jobs:
         run: |
           git add api/_kaspi/feed.json
           if git diff --cached --quiet; then echo "degisiklik yok — push yok"; exit 0; fi
-          git -c user.name=kazasyagrup -c user.email=kazasyagrup@gmail.com commit -q -m "Kaspi gece fiyatlari yenilendi (bulut, $(TZ=Asia/Almaty date '+%d.%m %H:%M')): resmi rakibin 50 tenge alti"
+          # 06.12: kimlik REPO ayarına yazılır — «commit -c» yalnız commit'e geçerliydi; araya başka botun commit'i girince
+          # pull --rebase kimliksiz kalıp duruyordu («empty ident name» → yarım rebase → 60 çalışmada 13 «Run failed»).
+          git config user.name kazasyagrup; git config user.email kazasyagrup@gmail.com
+          git commit -q -m "Kaspi gece fiyatlari yenilendi (bulut, $(TZ=Asia/Almaty date '+%d.%m %H:%M')): resmi rakibin 50 tenge alti"
           for i in 1 2 3; do
             git pull -q --rebase origin master && git push -q origin HEAD:master && echo "PUSH TAMAM $(git rev-parse --short HEAD)" && exit 0
+            git rebase --abort 2>/dev/null || true   # 06.12: yarım kalan birleştirme sonraki denemeyi bozmasın
             sleep 5
           done
           exit 1

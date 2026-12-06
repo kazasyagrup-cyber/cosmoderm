@@ -20,6 +20,12 @@ jobs:
           echo "$j"
           yas=$(echo "$j" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('yas_dk') if d.get('yas_dk') is not None else 9999)" 2>/dev/null || echo 9999)
           if [ "$yas" -gt 150 ]; then echo "::error::Cloudflare Kontrol Otomasyonu ${yas} dakikadir calismiyor (saatte bir olmali). Claude Code'a 'kontrol otomasyonu' deyin."; exit 1; fi
+          # 06.12: zarar durdurucu (15 dk'da bir) ve KİZ sağlık turu (saatte bir) ayrı ayrı — biri tek başına durursa da alarm
+          z=$(echo "$j" | python3 -c "import sys,json; d=json.load(sys.stdin); v=d.get('zarar_yas_dk'); print(9999 if v is None else v)" 2>/dev/null || echo 9999)
+          k=$(echo "$j" | python3 -c "import sys,json; d=json.load(sys.stdin); v=d.get('kiz_yas_dk'); print(9999 if v is None else v)" 2>/dev/null || echo 9999)
+          echo "zarar durdurucu ${z} dk once, KIZ saglik ${k} dk once"
+          if [ "$z" -gt 60 ]; then echo "::error::ZARAR DURDURUCU ${z} dakikadir calismiyor (15 dk'da bir olmali). Claude Code'a 'zarar durdurucu' deyin."; exit 1; fi
+          if [ "$k" -gt 150 ]; then echo "::error::KIZ saglik kontrolu ${k} dakikadir calismiyor (saatte bir olmali). Claude Code'a 'KIZ bekcisi' deyin."; exit 1; fi
       - name: Site aciliyor mu
         run: |
           k=$(curl -s -o /dev/null -w '%{http_code}' -m 30 https://www.cosmoderm.kz/)
@@ -30,6 +36,11 @@ jobs:
           KASPI_FEED_KEY: ${{ secrets.KASPI_FEED_KEY }}
         run: |
           if [ -z "$KASPI_FEED_KEY" ]; then echo "KASPI_FEED_KEY secret yok - feed kontrolu atlandi"; exit 0; fi
-          k=$(curl -s -o /dev/null -w '%{http_code}' -m 90 "https://www.cosmoderm.kz/k/$KASPI_FEED_KEY")
-          echo "feed HTTP $k"
+          # 06.12: 503 = feed'in kalem önbelleği ısınıyor (art arda çağrı doldurur) — 40 çalışmada 11 yanlış alarm. 5 deneme, 20 sn arayla.
+          for i in 1 2 3 4 5; do
+            k=$(curl -s -o /dev/null -w '%{http_code}' -m 90 "https://www.cosmoderm.kz/k/$KASPI_FEED_KEY")
+            echo "feed HTTP $k (deneme $i)"
+            if [ "$k" = "200" ]; then break; fi
+            sleep 20
+          done
           if [ "$k" != "200" ]; then echo "::error::Kaspi feed HTTP $k - Kaspi eski fiyat/stokta kalir"; exit 1; fi
