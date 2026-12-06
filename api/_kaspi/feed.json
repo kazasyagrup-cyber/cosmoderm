@@ -94,7 +94,7 @@
 "model": "Bioderma крем Atoderm Creme Ultra для лица 200 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 7730,
+"night": 8750,
 "stock": 14
 },
 {
@@ -110,7 +110,7 @@
 "model": "Bioderma крем Sebium Hydra для лица 40 мл",
 "brand": "bioderma",
 "day": 10400,
-"night": 8780,
+"night": 8818,
 "stock": 49,
 "kampanya": {
 "fiyat": 9990,
@@ -445,7 +445,7 @@
 "model": "Bioderma atoderm масло для тела 500 мл",
 "brand": "bioderma",
 "day": 16400,
-"night": 13750,
+"night": 16249,
 "stock": 4
 },
 {
@@ -1764,7 +1764,7 @@
 "model": "Bioderma Atoderm гель 1000 мл",
 "brand": "bioderma",
 "day": 17400,
-"night": 14450,
+"night": 17400,
 "stock": 4,
 "pool": "100319370_378955055"
 },
