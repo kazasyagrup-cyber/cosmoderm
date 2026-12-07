@@ -61,7 +61,7 @@
 "model": "Bioderma лосьон-тоник Sebium Lotion 200 мл",
 "brand": "bioderma",
 "day": 16900,
-"night": 15160,
+"night": 14100,
 "stock": 19
 },
 {
@@ -200,7 +200,7 @@
 "model": "Bioderma Sebium Hydra для умывания бальзам 200 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 11849,
+"night": 9830,
 "stock": 14
 },
 {
@@ -310,7 +310,7 @@
 "model": "Bioderma Atoderm Ultra-Gentle гель 1000",
 "brand": "bioderma",
 "day": 18400,
-"night": 18147,
+"night": 15150,
 "stock": 4
 },
 {
@@ -344,7 +344,7 @@
 "model": "Bioderma крем Photoderm Nude Touch Claire Light SPF50+ для лица 50 мл",
 "brand": "bioderma",
 "day": 13400,
-"night": 9990,
+"night": 9940,
 "stock": 1
 },
 {
@@ -486,7 +486,7 @@
 "model": "Bioderma Sensibio гель 200 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 9990,
+"night": 9830,
 "stock": 29
 },
 {
@@ -606,7 +606,7 @@
 "model": "Bioderma Node Fluid шампунь 400 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 9990,
+"night": 9830,
 "stock": 1
 },
 {
@@ -1221,7 +1221,7 @@
 "model": "Bioderma Sebium Gel Moussant гель 400 мл",
 "brand": "Bioderma",
 "day": 14900,
-"night": 13360,
+"night": 12700,
 "stock": 11
 },
 {
@@ -1247,7 +1247,7 @@
 "model": "Bioderma Sebium Moussant гель 45 мл",
 "brand": "Bioderma",
 "day": 4056,
-"night": 3950,
+"night": 3800,
 "stock": 4
 },
 {
@@ -1371,7 +1371,7 @@
 "model": "Bioderma Sensibio H2O Eye мицеллярная вода 125 мл",
 "brand": "Bioderma",
 "day": 8700,
-"night": 8649,
+"night": 7600,
 "stock": 1
 },
 {
@@ -1387,7 +1387,7 @@
 "model": "Bioderma сыворотка Sensibio Defensive для лица 30 мл",
 "brand": "Bioderma",
 "day": 16000,
-"night": 15950,
+"night": 13470,
 "stock": 4
 },
 {
@@ -1621,7 +1621,7 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9349,
+"night": 9298,
 "stock": 4,
 "pool": "104596412_814862873"
 },
@@ -2393,7 +2393,7 @@
 "model": "Bioderma крем-гель ATODERM Intensive Gel-Creme для лица 200 мл",
 "brand": "Bioderma",
 "day": 12800,
-"night": 12750,
+"night": 11230,
 "stock": 0
 },
 {
