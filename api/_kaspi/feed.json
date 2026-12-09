@@ -526,7 +526,7 @@
 "model": "Bioderma Atoderm масло 1000",
 "brand": "bioderma",
 "day": 20900,
-"night": 17771,
+"night": 16890,
 "stock": 4
 },
 {
@@ -558,7 +558,7 @@
 "model": "Bioderma сыворотка Sensibio AR+ BI для лица 30 мл",
 "brand": "bioderma",
 "day": 17900,
-"night": 17850,
+"night": 14800,
 "stock": 4
 },
 {
@@ -716,7 +716,7 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 11016,
+"night": 10946,
 "stock": 4
 },
 {
@@ -764,7 +764,7 @@
 "model": "Bioderma бальзам Cicabio Lip Repair 10 мл",
 "brand": "Bioderma",
 "day": 6000,
-"night": 5950,
+"night": 4780,
 "stock": 4
 },
 {
@@ -1836,7 +1836,7 @@
 "model": "Bioderma Atoderm гель 500 мл",
 "brand": "Bioderma",
 "day": 12400,
-"night": 11110,
+"night": 9867,
 "stock": 4,
 "pool": "150575248_15383076"
 },
