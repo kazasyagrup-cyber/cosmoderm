@@ -184,7 +184,8 @@
   // Aktif indirim kodu - zaman zaman degisecek/yenilenecek, sadece bu blogu
   // guncelle (brands: data.js -> brands id'leri, hangi markalara indirim uygulanacak).
   const ACTIVE_PROMO = {
-    code: "NAOS",
+    code: "НОВЫЙГОД", // 15.12.2026 kullanıcı: yeni yıl kodu −20% (Rusça; «yeniyil Türkçe olmasın»); NAOS kodu kaldırıldı
+    aliases: ["ЖАҢАЖЫЛ", "ЖАНАЖЫЛ"], // Kazakça yazan da indirimi alır (ekranda görünmez)
     discountPercent: 20,
     brands: ["bioderma", "institut-esthederm"]
   };
@@ -207,11 +208,16 @@
   let appliedPromoCode = "";
 
   function normalizePromoCode(value) {
-    return (value || "").trim().toUpperCase();
+    return (value || "").replace(/\s+/g, "").toUpperCase(); // «новый год» boşluklu da kabul
+  }
+
+  function promoCodeMatches(value) {
+    const v = normalizePromoCode(value);
+    return [ACTIVE_PROMO.code].concat(ACTIVE_PROMO.aliases || []).some((c) => normalizePromoCode(c) === v);
   }
 
   function isPromoActive() {
-    return normalizePromoCode(appliedPromoCode) === normalizePromoCode(ACTIVE_PROMO.code);
+    return promoCodeMatches(appliedPromoCode);
   }
 
   function productDiscountPercent(product) {
@@ -231,7 +237,7 @@
       appliedPromoCode = "";
       return "empty";
     }
-    if (normalized !== normalizePromoCode(ACTIVE_PROMO.code)) return "invalid";
+    if (!promoCodeMatches(normalized)) return "invalid";
     appliedPromoCode = normalized;
     return "applied";
   }
@@ -720,7 +726,7 @@
       <div class="promo-info">
         ${
           showPromoRibbon
-            ? `<div class="promo-discount-ribbon"><img class="promo-ribbon-icon" src="/assets/naos-icon.png" alt="" /> ${t("promo.discountRibbon").replace(
+            ? `<div class="promo-discount-ribbon"><span class="promo-ribbon-icon" aria-hidden="true">🎄</span> ${t("promo.discountRibbon").replace(
                 "{percent}",
                 ACTIVE_PROMO.discountPercent
               )} <span class="promo-ribbon-code">${ACTIVE_PROMO.code}</span></div>`
@@ -1174,6 +1180,53 @@
   renderInnovations();
   renderPromoSlide();
   startPromoAutoplay();
+
+  // === 15.12.2026 YENİ YIL AFİŞİ: kar yağışı + kodu kopyala (Ocak 2027'de kaldırılacak) ===
+  (function nyBanner() {
+    const banner = document.getElementById("ny-banner");
+    if (!banner) return;
+    const codeBtn = document.getElementById("ny-code");
+    const copied = document.getElementById("ny-copied");
+    if (codeBtn) {
+      codeBtn.textContent = ACTIVE_PROMO.code;
+      codeBtn.addEventListener("click", () => {
+        const done = () => { if (copied) { copied.hidden = false; setTimeout(() => (copied.hidden = true), 2500); } };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(ACTIVE_PROMO.code).then(done, done);
+        else done();
+        if (el.promoInput) el.promoInput.value = ACTIVE_PROMO.code;
+      });
+    }
+    const canvas = document.getElementById("ny-snow");
+    if (!canvas || !canvas.getContext) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const ctx = canvas.getContext("2d");
+    let W = 0, H = 0, flakes = [], raf = 0, visible = true;
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = banner.clientWidth; H = banner.clientHeight;
+      canvas.width = W * dpr; canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const n = Math.round(Math.min(140, Math.max(40, W / 10)));
+      flakes = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, r: 0.8 + Math.random() * 2.6, s: 0.3 + Math.random() * 0.9, d: Math.random() * Math.PI * 2, o: 0.45 + Math.random() * 0.5 }));
+    }
+    function frame() {
+      ctx.clearRect(0, 0, W, H);
+      for (const f of flakes) {
+        f.y += f.s; f.d += 0.012; f.x += Math.sin(f.d) * 0.45;
+        if (f.y > H + 4) { f.y = -4; f.x = Math.random() * W; }
+        if (f.x > W + 4) f.x = -4; else if (f.x < -4) f.x = W + 4;
+        ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255,255,255,${f.o})`; ctx.fill();
+      }
+      raf = visible ? requestAnimationFrame(frame) : 0;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver((es) => { visible = es[0].isIntersecting; if (visible && !raf) raf = requestAnimationFrame(frame); }).observe(banner);
+    }
+    raf = requestAnimationFrame(frame);
+  })();
   render();
   updateCartBadge();
   openProductFromHash();

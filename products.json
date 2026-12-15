@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:57:29.423Z",
+  "generated_at": "2026-12-15T04:50:30.997Z",
   "store": {
     "name": "CosmoDerm",
     "url": "https://www.cosmoderm.kz",
@@ -45,14 +45,14 @@
   },
   "active_promotions": [
     {
-      "code": "NAOS",
+      "code": "НОВЫЙГОД",
       "discount_percent": 20,
       "applies_to_brand": "Bioderma, Institut Esthederm",
       "applies_to_brands": [
         "Bioderma",
         "Institut Esthederm"
       ],
-      "how_to_use": "Введите промокод \"NAOS\" в корзине на сайте, скидка 20% на товары брендов Bioderma, Institut Esthederm применится автоматически. Код общедоступен, без регистрации/условий."
+      "how_to_use": "Введите промокод \"НОВЫЙГОД\" в корзине на сайте, скидка 20% на товары брендов Bioderma, Institut Esthederm применится автоматически. Код общедоступен, без регистрации/условий."
     }
   ],
   "products": [
@@ -68,9 +68,9 @@
       "volume": "200 мл",
       "price_kzt": 7920,
       "list_price_kzt": 9900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 9900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 9900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -119,9 +119,9 @@
       "volume": "100 мл",
       "price_kzt": 4720,
       "list_price_kzt": 5900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (4720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 5900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (4720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 5900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -170,9 +170,9 @@
       "volume": "400 мл",
       "price_kzt": 11920,
       "list_price_kzt": 14900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -221,9 +221,9 @@
       "volume": "100 мл",
       "price_kzt": 3600,
       "list_price_kzt": 4500,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (3600 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 4500 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (3600 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 4500 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -270,9 +270,9 @@
       "volume": "200 мл",
       "price_kzt": 9520,
       "list_price_kzt": 11900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -321,9 +321,9 @@
       "volume": "30 мл",
       "price_kzt": 11120,
       "list_price_kzt": 13900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -370,9 +370,9 @@
       "volume": "40 мл",
       "price_kzt": 8320,
       "list_price_kzt": 10400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10400 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem",
         "dehydrated"
@@ -420,9 +420,9 @@
       "volume": "30 мл",
       "price_kzt": 8720,
       "list_price_kzt": 10900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -469,9 +469,9 @@
       "volume": "30 мл",
       "price_kzt": 8720,
       "list_price_kzt": 10900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -518,9 +518,9 @@
       "volume": "850 мл",
       "price_kzt": 12000,
       "list_price_kzt": 15000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12000 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12000 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15000 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive",
         "dehydrated",
@@ -570,9 +570,9 @@
       "volume": "200 мл",
       "price_kzt": 9520,
       "list_price_kzt": 11900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -621,9 +621,9 @@
       "volume": "100 мл",
       "price_kzt": 5120,
       "list_price_kzt": 6400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (5120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 6400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (5120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 6400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -672,9 +672,9 @@
       "volume": "500 мл",
       "price_kzt": 12720,
       "list_price_kzt": 15900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -723,9 +723,9 @@
       "volume": "40 мл",
       "price_kzt": 7520,
       "list_price_kzt": 9400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 9400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 9400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -772,9 +772,9 @@
       "volume": "30 мл",
       "price_kzt": 14320,
       "list_price_kzt": 17900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 17900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 17900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -821,9 +821,9 @@
       "volume": "40 мл",
       "price_kzt": 9120,
       "list_price_kzt": 11400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -870,9 +870,9 @@
       "volume": "15 мл",
       "price_kzt": 6720,
       "list_price_kzt": 8400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -919,9 +919,9 @@
       "volume": "250 мл",
       "price_kzt": 6720,
       "list_price_kzt": 8400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -968,9 +968,9 @@
       "volume": "40 мл",
       "price_kzt": 7120,
       "list_price_kzt": 8900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -1017,9 +1017,9 @@
       "volume": "250 мл",
       "price_kzt": 6720,
       "list_price_kzt": 8400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -1066,9 +1066,9 @@
       "volume": "100 мл",
       "price_kzt": 3600,
       "list_price_kzt": 4500,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (3600 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 4500 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (3600 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 4500 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated",
         "sensitive"
@@ -1116,9 +1116,9 @@
       "volume": "40 мл",
       "price_kzt": 12320,
       "list_price_kzt": 15400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -1165,9 +1165,9 @@
       "volume": "30 мл",
       "price_kzt": 14320,
       "list_price_kzt": 17900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 17900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 17900 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -1214,9 +1214,9 @@
       "volume": "250 мл",
       "price_kzt": 6720,
       "list_price_kzt": 8400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated",
         "sensitive"
@@ -1264,9 +1264,9 @@
       "volume": "50 мл",
       "price_kzt": 12320,
       "list_price_kzt": 15400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated",
         "sensitive"
@@ -1314,9 +1314,9 @@
       "volume": "40 мл",
       "price_kzt": 12320,
       "list_price_kzt": 15400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated",
         "sensitive"
@@ -1364,9 +1364,9 @@
       "volume": "100 мл",
       "price_kzt": 4720,
       "list_price_kzt": 5900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (4720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 5900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (4720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 5900 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic",
         "sensitive"
@@ -1414,9 +1414,9 @@
       "volume": "500 мл",
       "price_kzt": 17520,
       "list_price_kzt": 21900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (17520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 21900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (17520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 21900 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -1463,9 +1463,9 @@
       "volume": "200 мл",
       "price_kzt": 12320,
       "list_price_kzt": 15400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -1512,9 +1512,9 @@
       "volume": "500 мл",
       "price_kzt": 10320,
       "list_price_kzt": 12900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (10320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 12900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (10320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 12900 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -1561,9 +1561,9 @@
       "volume": "200 мл",
       "price_kzt": 7120,
       "list_price_kzt": 8900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -1610,9 +1610,9 @@
       "volume": "500 мл",
       "price_kzt": 9120,
       "list_price_kzt": 11400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic",
         "sensitive"
@@ -1662,9 +1662,9 @@
       "volume": "4 г",
       "price_kzt": 4320,
       "list_price_kzt": 5400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (4320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 5400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (4320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 5400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic",
         "sensitive"
@@ -1712,9 +1712,9 @@
       "volume": "500 мл",
       "price_kzt": 15200,
       "list_price_kzt": 19000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (15200 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 19000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (15200 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 19000 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -1761,9 +1761,9 @@
       "volume": "40 мл",
       "price_kzt": 9520,
       "list_price_kzt": 11900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem",
         "pigmented"
@@ -1811,9 +1811,9 @@
       "volume": "100 мл",
       "price_kzt": 11920,
       "list_price_kzt": 14900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -1860,9 +1860,9 @@
       "volume": "40 мл",
       "price_kzt": 10320,
       "list_price_kzt": 12900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (10320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 12900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (10320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 12900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive",
         "pigmented"
@@ -1910,9 +1910,9 @@
       "volume": "40 мл",
       "price_kzt": 7120,
       "list_price_kzt": 8900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic",
         "sensitive"
@@ -1960,9 +1960,9 @@
       "volume": "40 мл",
       "price_kzt": 7120,
       "list_price_kzt": 8900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -2009,9 +2009,9 @@
       "volume": "15 мл",
       "price_kzt": 12800,
       "list_price_kzt": 16000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12800 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 16000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12800 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 16000 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -2058,9 +2058,9 @@
       "volume": "40 мл",
       "price_kzt": 14400,
       "list_price_kzt": 18000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14400 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 18000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14400 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 18000 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented",
         "sensitive"
@@ -2108,9 +2108,9 @@
       "volume": "200 мл",
       "price_kzt": 9520,
       "list_price_kzt": 11900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -2159,9 +2159,9 @@
       "volume": "125 мл",
       "price_kzt": 7120,
       "list_price_kzt": 8900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
       "skin_types": [],
       "name": "Nodé DS+",
       "description": {
@@ -2208,9 +2208,9 @@
       "volume": "400 мл",
       "price_kzt": 9520,
       "list_price_kzt": 11900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
       "skin_types": [],
       "name": "Nodé Fluid",
       "description": {
@@ -2255,9 +2255,9 @@
       "volume": "400 мл",
       "price_kzt": 11920,
       "list_price_kzt": 14900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
       "skin_types": [],
       "name": "Nodé P Shampooing",
       "description": {
@@ -2302,9 +2302,9 @@
       "volume": "400 мл",
       "price_kzt": 11920,
       "list_price_kzt": 14900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -2351,9 +2351,9 @@
       "volume": "400 мл",
       "price_kzt": 11920,
       "list_price_kzt": 14900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -2400,9 +2400,9 @@
       "volume": "150 мл",
       "price_kzt": 9120,
       "list_price_kzt": 11400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -2451,9 +2451,9 @@
       "volume": "150 мл",
       "price_kzt": 14880,
       "list_price_kzt": 18600,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14880 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 18600 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14880 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 18600 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -2500,9 +2500,9 @@
       "volume": "30 мл",
       "price_kzt": 8720,
       "list_price_kzt": 10900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem",
         "sensitive"
@@ -2550,9 +2550,9 @@
       "volume": "30 мл",
       "price_kzt": 14320,
       "list_price_kzt": 17900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 17900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 17900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -2599,9 +2599,9 @@
       "volume": "100 мл",
       "price_kzt": 6720,
       "list_price_kzt": 8400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -2648,9 +2648,9 @@
       "volume": "200 мл",
       "price_kzt": 9520,
       "list_price_kzt": 11900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem",
         "sensitive"
@@ -2700,9 +2700,9 @@
       "volume": "200 мл",
       "price_kzt": 13520,
       "list_price_kzt": 16900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (13520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 16900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (13520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 16900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -2749,9 +2749,9 @@
       "volume": "40 мл",
       "price_kzt": 13520,
       "list_price_kzt": 16900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (13520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 16900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (13520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 16900 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -2798,9 +2798,9 @@
       "volume": "40 мл",
       "price_kzt": 11760,
       "list_price_kzt": 14700,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11760 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14700 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11760 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14700 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -2847,9 +2847,9 @@
       "volume": "40 мл",
       "price_kzt": 11760,
       "list_price_kzt": 14700,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11760 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14700 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11760 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14700 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -2896,9 +2896,9 @@
       "volume": "40 мл",
       "price_kzt": 9120,
       "list_price_kzt": 11400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -2945,9 +2945,9 @@
       "volume": "250 мл",
       "price_kzt": 8320,
       "list_price_kzt": 10400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -2996,9 +2996,9 @@
       "volume": "70 мл",
       "price_kzt": 8720,
       "list_price_kzt": 10900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -3045,9 +3045,9 @@
       "volume": "40 мл",
       "price_kzt": 7520,
       "list_price_kzt": 9400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 9400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 9400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -3094,9 +3094,9 @@
       "volume": "150 мл",
       "price_kzt": 9200,
       "list_price_kzt": 11500,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9200 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11500 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9200 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11500 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -3143,9 +3143,9 @@
       "volume": "30 мл",
       "price_kzt": 14320,
       "list_price_kzt": 17900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 17900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 17900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -3192,9 +3192,9 @@
       "volume": "40 мл",
       "price_kzt": 7120,
       "list_price_kzt": 8900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive",
         "oily-problem"
@@ -3242,9 +3242,9 @@
       "volume": "200 мл",
       "price_kzt": 9520,
       "list_price_kzt": 11900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive",
         "oily-problem"
@@ -3294,9 +3294,9 @@
       "volume": "15 мл",
       "price_kzt": 6720,
       "list_price_kzt": 8400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -3343,9 +3343,9 @@
       "volume": "125 мл",
       "price_kzt": 6960,
       "list_price_kzt": 8700,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6960 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8700 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6960 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8700 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -3392,9 +3392,9 @@
       "volume": "400 мл",
       "price_kzt": 11520,
       "list_price_kzt": 14400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14400 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -3443,9 +3443,9 @@
       "volume": "40 мл",
       "price_kzt": 12320,
       "list_price_kzt": 15400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated",
         "dry-atopic"
@@ -3493,9 +3493,9 @@
       "volume": "1 л",
       "price_kzt": 14720,
       "list_price_kzt": 18400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 18400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 18400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic",
         "sensitive"
@@ -3545,9 +3545,9 @@
       "volume": "500 мл",
       "price_kzt": 13120,
       "list_price_kzt": 16400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (13120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 16400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (13120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 16400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic",
         "sensitive"
@@ -3595,9 +3595,9 @@
       "volume": "100 мл",
       "price_kzt": 9920,
       "list_price_kzt": 12400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 12400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 12400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -3644,9 +3644,9 @@
       "volume": "200 мл",
       "price_kzt": 12320,
       "list_price_kzt": 15400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -3693,9 +3693,9 @@
       "volume": "15 мл",
       "price_kzt": 5120,
       "list_price_kzt": 6400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (5120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 6400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (5120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 6400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -3742,9 +3742,9 @@
       "volume": "50 мл",
       "price_kzt": 3520,
       "list_price_kzt": 4400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (3520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 4400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (3520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 4400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -3791,9 +3791,9 @@
       "volume": "40 мл",
       "price_kzt": 5120,
       "list_price_kzt": 6400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (5120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 6400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (5120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 6400 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -3840,9 +3840,9 @@
       "volume": "40 мл",
       "price_kzt": 8160,
       "list_price_kzt": 10200,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8160 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10200 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8160 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10200 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -3889,9 +3889,9 @@
       "volume": "40 мл",
       "price_kzt": 10320,
       "list_price_kzt": 12900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (10320 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 12900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (10320 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 12900 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -3938,9 +3938,9 @@
       "volume": "100 мл",
       "price_kzt": 12720,
       "list_price_kzt": 15900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -3987,9 +3987,9 @@
       "volume": "40 мл",
       "price_kzt": 11120,
       "list_price_kzt": 13900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -4036,9 +4036,9 @@
       "volume": "40 мл",
       "price_kzt": 11120,
       "list_price_kzt": 13900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -4085,9 +4085,9 @@
       "volume": "150 мл",
       "price_kzt": 13920,
       "list_price_kzt": 17400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (13920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 17400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (13920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 17400 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -4134,9 +4134,9 @@
       "volume": "100 мл",
       "price_kzt": 11920,
       "list_price_kzt": 14900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -4183,9 +4183,9 @@
       "volume": "40 мл",
       "price_kzt": 11120,
       "list_price_kzt": 13900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -4232,9 +4232,9 @@
       "volume": "200 мл",
       "price_kzt": 6720,
       "list_price_kzt": 8400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -4281,9 +4281,9 @@
       "volume": "40 мл",
       "price_kzt": 11120,
       "list_price_kzt": 13900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 13900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -4330,9 +4330,9 @@
       "volume": "40 мл",
       "price_kzt": 8720,
       "list_price_kzt": 10900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -4379,9 +4379,9 @@
       "volume": "40 мл",
       "price_kzt": 10720,
       "list_price_kzt": 13400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (10720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 13400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (10720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 13400 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -4428,9 +4428,9 @@
       "volume": "100 мл",
       "price_kzt": 11920,
       "list_price_kzt": 14900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (11920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 14900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -4477,9 +4477,9 @@
       "volume": "50 мл",
       "price_kzt": 6560,
       "list_price_kzt": 8200,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6560 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8200 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6560 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8200 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -4526,9 +4526,9 @@
       "volume": "200 мл",
       "price_kzt": 8720,
       "list_price_kzt": 10900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10900 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic",
         "sensitive"
@@ -4578,9 +4578,9 @@
       "volume": "10 мл",
       "price_kzt": 4800,
       "list_price_kzt": 6000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (4800 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 6000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (4800 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 6000 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -4627,9 +4627,9 @@
       "volume": "100 мл",
       "price_kzt": 7120,
       "list_price_kzt": 8900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8900 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic",
         "sensitive"
@@ -4677,9 +4677,9 @@
       "volume": "250 мл",
       "price_kzt": 6720,
       "list_price_kzt": 8400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8400 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -4726,9 +4726,9 @@
       "volume": "50 мл",
       "price_kzt": 18000,
       "list_price_kzt": 22500,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (18000 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 22500 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (18000 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 22500 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -4775,9 +4775,9 @@
       "volume": "75 мл",
       "price_kzt": 9440,
       "list_price_kzt": 11800,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (9440 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 11800 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (9440 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 11800 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented",
         "sensitive"
@@ -4825,9 +4825,9 @@
       "volume": "1 л",
       "price_kzt": 12720,
       "list_price_kzt": 15900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (12720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 15900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (12720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 15900 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -4876,9 +4876,9 @@
       "volume": "75 г",
       "price_kzt": 7520,
       "list_price_kzt": 9400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 9400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 9400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -4925,9 +4925,9 @@
       "volume": "40 мл",
       "price_kzt": 7520,
       "list_price_kzt": 9400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (7520 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 9400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (7520 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 9400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive",
         "dry-atopic"
@@ -4975,9 +4975,9 @@
       "volume": "125 мл",
       "price_kzt": 10000,
       "list_price_kzt": 12500,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (10000 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 12500 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (10000 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 12500 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -5024,9 +5024,9 @@
       "volume": "200 мл",
       "price_kzt": 13120,
       "list_price_kzt": 16400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (13120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 16400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (13120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 16400 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive",
         "dehydrated"
@@ -5074,9 +5074,9 @@
       "volume": "400 мл",
       "price_kzt": 14720,
       "list_price_kzt": 18400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 18400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 18400 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated",
         "sensitive"
@@ -5124,9 +5124,9 @@
       "volume": "400 мл",
       "price_kzt": 17440,
       "list_price_kzt": 21800,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (17440 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 21800 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (17440 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 21800 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive",
         "dry-atopic"
@@ -5174,9 +5174,9 @@
       "volume": "150 мл",
       "price_kzt": 8640,
       "list_price_kzt": 10800,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (8640 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 10800 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (8640 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 10800 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -5225,9 +5225,9 @@
       "volume": "75 мл",
       "price_kzt": 6960,
       "list_price_kzt": 8700,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (6960 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 8700 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (6960 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 8700 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -5274,9 +5274,9 @@
       "volume": "75 мл",
       "price_kzt": 14240,
       "list_price_kzt": 17800,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14240 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 17800 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14240 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 17800 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -5323,9 +5323,9 @@
       "volume": "150 мл",
       "price_kzt": 20720,
       "list_price_kzt": 25900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (20720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 25900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (20720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 25900 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -5374,9 +5374,9 @@
       "volume": "200 мл",
       "price_kzt": 15920,
       "list_price_kzt": 19900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (15920 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 19900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (15920 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 19900 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated",
         "sensitive"
@@ -5424,9 +5424,9 @@
       "volume": "30 мл",
       "price_kzt": 14000,
       "list_price_kzt": 17500,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14000 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 17500 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14000 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 17500 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -5473,9 +5473,9 @@
       "volume": "50 мл",
       "price_kzt": 20400,
       "list_price_kzt": 25500,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (20400 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 25500 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (20400 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 25500 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -5522,9 +5522,9 @@
       "volume": "30 мл",
       "price_kzt": 18560,
       "list_price_kzt": 23200,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (18560 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 23200 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (18560 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 23200 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -5571,9 +5571,9 @@
       "volume": "50 мл",
       "price_kzt": 22880,
       "list_price_kzt": 28600,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (22880 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 28600 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (22880 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 28600 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -5620,9 +5620,9 @@
       "volume": "15 мл",
       "price_kzt": 16000,
       "list_price_kzt": 20000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (16000 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 20000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (16000 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 20000 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -5669,9 +5669,9 @@
       "volume": "50 мл",
       "price_kzt": 14000,
       "list_price_kzt": 17500,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14000 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 17500 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14000 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 17500 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -5718,9 +5718,9 @@
       "volume": "30 мл",
       "price_kzt": 14560,
       "list_price_kzt": 18200,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14560 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 18200 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14560 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 18200 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -5767,9 +5767,9 @@
       "volume": "50 мл",
       "price_kzt": 22080,
       "list_price_kzt": 27600,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (22080 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 27600 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (22080 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 27600 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -5816,9 +5816,9 @@
       "volume": "50 мл",
       "price_kzt": 24640,
       "list_price_kzt": 30800,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (24640 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 30800 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (24640 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 30800 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -5865,9 +5865,9 @@
       "volume": "30 мл",
       "price_kzt": 16880,
       "list_price_kzt": 21100,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (16880 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 21100 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (16880 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 21100 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
@@ -5914,9 +5914,9 @@
       "volume": "30 мл",
       "price_kzt": 15760,
       "list_price_kzt": 19700,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (15760 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 19700 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (15760 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 19700 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -5963,9 +5963,9 @@
       "volume": "50 мл",
       "price_kzt": 22960,
       "list_price_kzt": 28700,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (22960 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 28700 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (22960 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 28700 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -6012,9 +6012,9 @@
       "volume": "15 мл",
       "price_kzt": 26560,
       "list_price_kzt": 33200,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (26560 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 33200 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (26560 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 33200 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -6061,9 +6061,9 @@
       "volume": "50 мл",
       "price_kzt": 19440,
       "list_price_kzt": 24300,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (19440 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 24300 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (19440 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 24300 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -6110,9 +6110,9 @@
       "volume": "30 мл",
       "price_kzt": 16560,
       "list_price_kzt": 20700,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (16560 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 20700 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (16560 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 20700 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem",
         "pigmented"
@@ -6160,9 +6160,9 @@
       "volume": "130 мл",
       "price_kzt": 18400,
       "list_price_kzt": 23000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (18400 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 23000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (18400 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 23000 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -6209,9 +6209,9 @@
       "volume": "30 мл",
       "price_kzt": 18400,
       "list_price_kzt": 23000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (18400 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 23000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (18400 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 23000 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -6258,9 +6258,9 @@
       "volume": "50 мл",
       "price_kzt": 19280,
       "list_price_kzt": 24100,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (19280 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 24100 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (19280 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 24100 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -6307,9 +6307,9 @@
       "volume": "75 мл",
       "price_kzt": 14720,
       "list_price_kzt": 18400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (14720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 18400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (14720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 18400 KZT (list_price_kzt).",
       "skin_types": [
         "oily-problem"
       ],
@@ -6356,9 +6356,9 @@
       "volume": "30 мл",
       "price_kzt": 19600,
       "list_price_kzt": 24500,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (19600 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 24500 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (19600 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 24500 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -6405,9 +6405,9 @@
       "volume": "50 мл",
       "price_kzt": 21120,
       "list_price_kzt": 26400,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (21120 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 26400 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (21120 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 26400 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -6454,9 +6454,9 @@
       "volume": "15 мл",
       "price_kzt": 16720,
       "list_price_kzt": 20900,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (16720 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 20900 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (16720 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 20900 KZT (list_price_kzt).",
       "skin_types": [
         "dehydrated"
       ],
@@ -6503,9 +6503,9 @@
       "volume": "50 мл",
       "price_kzt": 26160,
       "list_price_kzt": 32700,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (26160 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 32700 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (26160 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 32700 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -6552,9 +6552,9 @@
       "volume": "15 мл",
       "price_kzt": 31200,
       "list_price_kzt": 39000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (31200 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 39000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (31200 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 39000 KZT (list_price_kzt).",
       "skin_types": [
         "dry-atopic"
       ],
@@ -6601,9 +6601,9 @@
       "volume": "150 мл",
       "price_kzt": 17840,
       "list_price_kzt": 22300,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (17840 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 22300 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (17840 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 22300 KZT (list_price_kzt).",
       "skin_types": [],
       "name": "Bronz Impulse",
       "description": {
@@ -6648,9 +6648,9 @@
       "volume": "50 мл",
       "price_kzt": 22640,
       "list_price_kzt": 28300,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (22640 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 28300 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (22640 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 28300 KZT (list_price_kzt).",
       "skin_types": [
         "pigmented"
       ],
@@ -6697,9 +6697,9 @@
       "volume": "50 мл",
       "price_kzt": 22400,
       "list_price_kzt": 28000,
-      "promo_code": "NAOS",
+      "promo_code": "НОВЫЙГОД",
       "promo_discount_percent": 20,
-      "promo_note": "price_kzt (22400 KZT) уже включает скидку 20% по общедоступному промокоду NAOS. Обычная цена без промокода: 28000 KZT (list_price_kzt).",
+      "promo_note": "price_kzt (22400 KZT) уже включает скидку 20% по общедоступному промокоду НОВЫЙГОД. Обычная цена без промокода: 28000 KZT (list_price_kzt).",
       "skin_types": [
         "sensitive"
       ],
