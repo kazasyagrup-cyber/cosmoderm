@@ -21,6 +21,10 @@ RESMI_ID = '30234404'   # 10.11: Bioderma - Institut Esthederm Official (set_res
 KOM, VERGI = 0.122, 0.03; ESIKLER = (9990, 4990)   # 23.10: teslimat eşiği kuralı · 21.11 A2: KOM banka ekstresinden ÖLÇÜLDÜ (обработка данных %11,2 + процессинг %0,94)
 PAKET, IADE = 200, 5   # 21.11 A2 (kullanıcı «direk uygula»): paketleme 200 ₸/adet + iade maliyeti 5 ₸/satış (iade %0,4, ölçülen) — naos-kz-rapor/maliyet_ortak.py ile aynı
 BOT_RAKIP, BOT_FARK = {'30348533'}, 5   # 24.10: DERMA COSMETOLOGY — fiyatımızın 1 ₸ altına inen bot; 1..BOT_FARK ₸ altımızdaysa yok sayılır
+# 16.12 kullanıcı: «gündüzde yılbaşı gecesi dahil gece fiyatı mantığıyla rekabet et; tek şart BEEV ve Цветная аптека'dan UCUZ OLMA, en fazla onlarla
+# aynı fiyat». feed.json gunduz_rekabet_bit tarihine kadar her ilana it['gunduz'] yazılır (gece kuralı: resmi rakip −50 / %10 kâr tabanı / teslimat
+# eşiği; ama ≥ BEEV ve ≥ Цветная fiyatı; ≤ gündüz РРЦ 'day'). 'day' DEĞİŞMEZ (РРЦ kalır, bitişte kendiliğinden ona döner). Sunan: cosmoderm-api kaspiFeed.
+GUNDUZ_ZEMIN = {'30234404', '15749337'}   # BEEV (Bioderma - Institut Esthederm Official) · Cvetnaya (Цветная аптека)
 
 # 25.10 kullanıcı: DERMA COSMETOLOGY ile ortak kartlarda gece indirimi YOK (gece = gündüz = indirimsiz fiyat; rakip −50 ve teslimat eşiği uygulanmaz).
 # 1 haftalık deneme: derma_ortak.json 'bit' tarihinden sonra kendiliğinden eski kurala döner. Günlük rapor: derma_rapor.py
@@ -88,10 +92,27 @@ SKU_PID = {'182626': '112596890', '186622': '109450800'}   # standart dışı SK
 feed_txt = open(FEED, encoding='utf-8').read()
 feed = json.loads(feed_txt)
 items = feed['items']
+_GB = feed.get('gunduz_rekabet_bit')
+GUNDUZ_AKTIF = bool(_GB) and datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(_GB)
+
+def gunduz_hesap(day, ham, offs, cost):
+    """16.12: gündüz rekabet fiyatı — gece kuralının eşik öncesi fiyatı (ham), BEEV/Цветная'nın altına inmez, РРЦ'yi (day) geçmez, sonra teslimat eşiği."""
+    zemin = 0
+    for m in GUNDUZ_ZEMIN:
+        fp = [o['price'] for o in offs if str(o.get('merchantId')) == m and o.get('price')]
+        if fp: zemin = max(zemin, int(math.ceil(min(fp))))
+    g = min(day, max(int(ham), zemin))
+    for e in ESIKLER:
+        if zemin <= e < g and teslimat(e) < teslimat(g) and net(e, cost) >= net(g, cost) and net(e, cost) >= MIN_KAR * e:
+            g = e; break
+    return int(g), zemin
 
 cache, hata, degisen, nedenler, fren = {}, 0, 0, {}, 0
+gdegisen, gnedenler = 0, {}
 for it in items:
     sku = it['sku']; day = it['day']; old = it['night']
+    gold = it.pop('gunduz', None)   # yalnız aşağıdaki normal kuraldan geçen ilan yeniden alır; diğerleri gündüz = РРЦ (day)
+    offs = None
     pid = SKU_PID.get(sku, sku.split('_')[0])
     cost = ALIS.get(sku)
     yeni, neden = day, ''
@@ -152,7 +173,7 @@ for it in items:
             yeni, neden = day, 'teklifler okunamadı'
         else:
             rakip = [(str(o.get('merchantId')), o['price']) for o in offs if o.get('isBrandOfficialPartner') and str(o.get('merchantId')) != MID and o.get('price')]
-            bot = [(m, p) for m, p in rakip if m in BOT_RAKIP and any(1 <= ref - p <= BOT_FARK for ref in (old, day))]
+            bot = [(m, p) for m, p in rakip if m in BOT_RAKIP and any(1 <= ref - p <= BOT_FARK for ref in (old, day, gold or 0))]
             if bot: fren += 1   # 24.10 bot freni: bizi 1 ₸ altından takip eden botu kovalama
             resmi = [p for m, p in rakip if (m, p) not in bot]
             if not resmi:
@@ -164,6 +185,14 @@ for it in items:
                 elif hedef >= taban: yeni, neden = hedef, 'resmi rakip − 50'
                 elif taban < day: yeni, neden = taban, '%10 kâr tabanı'
                 else: yeni, neden = day, 'taban ≥ gündüz'
+    if GUNDUZ_AKTIF and cost and offs is not None:
+        g, zemin = gunduz_hesap(day, yeni, offs, cost)
+        if g < day:
+            it['gunduz'] = g
+            k = 'BEEV/Цветная fiyatı (zemin)' if g == zemin else 'teslimat eşiği' if g in ESIKLER else 'gece kuralı'
+        else: k = 'РРЦ (inmedi)'
+        gnedenler[k] = gnedenler.get(k, 0) + 1
+        if it.get('gunduz') != gold: gdegisen += 1
     if cost:   # 23.10 teslimat eşiği: kademenin hemen üstündeki fiyat → eşiğe in (yalnız net kâr artıyorsa)
         for e in ESIKLER:
             if e < yeni and teslimat(e) < teslimat(yeni) and net(e, cost) >= net(yeni, cost) and net(e, cost) >= MIN_KAR * e:
@@ -178,6 +207,9 @@ print(f'{len(items)} ilan, {len(cache)} kart okundu, {hata} hata, {degisen} gece
 print(f'gece inen ilan: {len(ind)} | ort. indirim %{(sum(1 - it["night"] / it["day"] for it in ind) / max(1, len(ind))) * 100:.1f}')
 print('nedenler:', nedenler)
 print('bot freni (DERMA yok sayıldı):', fren, 'ilan')
+gi = [it for it in items if it.get('gunduz')]
+print(f'GÜNDÜZ rekabet: {"AKTİF → " + _GB if GUNDUZ_AKTIF else "kapalı"} | inen ilan {len(gi)}, değişen {gdegisen} | ort. indirim %'
+      f'{(sum(1 - it["gunduz"] / it["day"] for it in gi) / max(1, len(gi))) * 100:.1f} | nedenler: {gnedenler}')
 print('parmak izi:', hashlib.sha256(json.dumps([[it['sku'], it['night']] for it in items]).encode()).hexdigest()[:12])
 
 if hata > len(cache) * 0.3:

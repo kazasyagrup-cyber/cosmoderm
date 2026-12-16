@@ -87,6 +87,8 @@ module.exports = async (req, res) => {
   const hour = (new Date().getUTCHours() + feed.tz_offset) % 24;
   const gunduzGece = !!feed.gece_tum_gun_bit && Date.now() < Date.parse(feed.gece_tum_gun_bit);   // 20.11 kullanıcı: Kasım indirimi — bu tarihe kadar GÜNDÜZ DE gece fiyatı; tarihte kendiliğinden normale döner
   const night = gunduzGece || Date.now() >= (feed.night_start_ms || 0) && (hour >= feed.night_from || hour < feed.night_to);  // night_start_ms öncesi hep gündüz fiyatı
+  const gunduzRek = !!feed.gunduz_rekabet_bit && Date.now() < Date.parse(feed.gunduz_rekabet_bit);   // 16.12: cosmoderm-api kaspiFeed ile aynı (gündüz rekabet fiyatı it.gunduz)
+  const gunduzFiyat = (it) => (gunduzRek && Number.isFinite(it.gunduz) && it.gunduz > 0 && it.gunduz <= it.day ? it.gunduz : it.day);
 
   let sold = {}, snap = null;
   if (process.env.KASPI_TOKEN) {
@@ -124,7 +126,7 @@ module.exports = async (req, res) => {
     // (Aynı gün önce denenen "Kaspi'de 1 eksik göster" güvenlik payı KALDIRILDI.)
     const stock = ean ? snap.R[ean] : Math.max(0, (g in base ? base[g] : it.stock) - poolSold[g]);
     // 24.10: süreli kampanya — it.kampanya {fiyat, bas, bit (ISO, Almatı +05:00)}: pencere içinde gece+gündüz min(kampanya, normal); bitişte KENDİLİĞİNDEN normale döner (iş/zamanlayıcı gerekmez)
-    const k = it.kampanya, normal = night ? it.night : it.day;
+    const k = it.kampanya, normal = night ? it.night : gunduzFiyat(it);
     const price = k && Date.now() >= Date.parse(k.bas) && Date.now() < Date.parse(k.bit) ? Math.min(k.fiyat, normal) : normal;
     out.push(`<offer sku="${esc(it.sku)}"><model>${esc(it.model)}</model>${it.brand ? `<brand>${esc(it.brand)}</brand>` : ''}` +
       `<availabilities><availability available="${stock > 0 ? 'yes' : 'no'}" storeId="${esc(feed.store)}"${stock > 0 ? ` stockCount="${stock}"` : ''}/></availabilities>` +
