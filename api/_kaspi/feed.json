@@ -597,9 +597,9 @@
 "model": "Bioderma сыворотка Sensibio AR+ BI для лица 30 мл",
 "brand": "bioderma",
 "day": 17900,
-"night": 15801,
+"night": 15748,
 "stock": 4,
-"gunduz": 15851
+"gunduz": 15798
 },
 {
 "sku": "798193324_296254224",
@@ -1802,10 +1802,10 @@
 "model": "Bioderma Sensibio Moussant гель 200 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 11591,
+"night": 11538,
 "stock": 29,
 "pool": "21900355_139862",
-"gunduz": 11641
+"gunduz": 11588
 },
 {
 "sku": "157521684_15383076",
@@ -1944,7 +1944,7 @@
 "model": "Bioderma Atoderm гель 500 мл",
 "brand": "Bioderma",
 "day": 12400,
-"night": 9648,
+"night": 9595,
 "stock": 4,
 "pool": "150575248_15383076"
 },
@@ -2191,10 +2191,10 @@
 "model": "Bioderma Sebium H2O для чувствительной кожи мицеллярная вода 250 мл",
 "brand": "Bioderma",
 "day": 7900,
-"night": 7186,
+"night": 7135,
 "stock": 4,
 "pool": "21900307_15383076",
-"gunduz": 7186
+"gunduz": 7135
 },
 {
 "sku": "143144860_15383076",
