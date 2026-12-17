@@ -1580,9 +1580,10 @@
 "model": "Bioderma Atoderm крем для лица 200 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 8900,
+"night": 7730,
 "stock": 14,
-"pool": "182626"
+"pool": "182626",
+"gunduz": 7730
 },
 {
 "sku": "143144511_15383076",
