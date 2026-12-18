@@ -694,17 +694,20 @@
 "brand": "institutesthederm",
 "day": 19410,
 "night": 19410,
-"stock": 2
+"stock": 2,
+"day_once": 19410,
+"tavan_once": 19410
 },
 {
 "sku": "115704134_15383076",
 "model": "Institut Esthederm сыворотка Age Proteom для лица 30 мл",
 "brand": "institutesthederm",
-"day": 24500,
+"day": 19410,
 "night": 19410,
 "stock": 2,
 "pool": "121657456_404466181",
-"gunduz": 19410
+"day_once": 24500,
+"tavan_once": 19410
 },
 {
 "sku": "102415463_15383076",
@@ -800,7 +803,9 @@
 "brand": "Institut Esthederm",
 "day": 17870,
 "night": 17870,
-"stock": 1
+"stock": 1,
+"day_once": 17870,
+"tavan_once": 17870
 },
 {
 "sku": "163393089_15383076",
@@ -834,16 +839,20 @@
 "brand": "Institut Esthederm",
 "day": 12420,
 "night": 12420,
-"stock": 4
+"stock": 4,
+"day_once": 12420,
+"tavan_once": 12420
 },
 {
 "sku": "17700740_15383076",
 "model": "Institut Esthederm Cellular Water Eau Cellulaire Spray лосьон для тела 200 мл",
 "brand": "Institut Esthederm",
-"day": 15990,
-"night": 15990,
+"day": 12420,
+"night": 12420,
 "stock": 4,
-"pool": "117134931_15383076"
+"pool": "117134931_15383076",
+"day_once": 15990,
+"tavan_once": 15990
 },
 {
 "sku": "164985156_15383076",
@@ -851,7 +860,9 @@
 "brand": "Institut Esthederm",
 "day": 20390,
 "night": 20390,
-"stock": 1
+"stock": 1,
+"day_once": 20390,
+"tavan_once": 20390
 },
 {
 "sku": "165068339_15383076",
@@ -859,7 +870,9 @@
 "brand": "Institut Esthederm",
 "day": 29540,
 "night": 29540,
-"stock": 1
+"stock": 1,
+"day_once": 29540,
+"tavan_once": 29540
 },
 {
 "sku": "152687550_15383076",
@@ -867,7 +880,9 @@
 "brand": "Institut Esthederm",
 "day": 7600,
 "night": 7600,
-"stock": 1
+"stock": 1,
+"day_once": 7600,
+"tavan_once": 7600
 },
 {
 "sku": "164420665_15383076",
@@ -956,7 +971,9 @@
 "brand": "Institut Esthederm",
 "day": 15150,
 "night": 15150,
-"stock": 1
+"stock": 1,
+"day_once": 15150,
+"tavan_once": 15150
 },
 {
 "sku": "103548511_15383076",
@@ -964,7 +981,9 @@
 "brand": "Institut Esthederm",
 "day": 19400,
 "night": 19400,
-"stock": 1
+"stock": 1,
+"day_once": 19400,
+"tavan_once": 19400
 },
 {
 "sku": "17600040_15383076",
@@ -972,7 +991,9 @@
 "brand": "Institut Esthederm",
 "day": 22270,
 "night": 22270,
-"stock": 1
+"stock": 1,
+"day_once": 22270,
+"tavan_once": 22270
 },
 {
 "sku": "101386932_15383076",
@@ -980,7 +1001,9 @@
 "brand": "Institut Esthederm",
 "day": 16260,
 "night": 16260,
-"stock": 1
+"stock": 1,
+"day_once": 16260,
+"tavan_once": 16260
 },
 {
 "sku": "17700009_15383076",
@@ -988,7 +1011,9 @@
 "brand": "Institut Esthederm",
 "day": 18500,
 "night": 18500,
-"stock": 1
+"stock": 1,
+"day_once": 18500,
+"tavan_once": 18500
 },
 {
 "sku": "159738165_15383076",
@@ -996,7 +1021,9 @@
 "brand": "Institut Esthederm",
 "day": 18590,
 "night": 18590,
-"stock": 1
+"stock": 1,
+"day_once": 18590,
+"tavan_once": 18590
 },
 {
 "sku": "117376301_15383076",
@@ -1004,7 +1031,9 @@
 "brand": "Institut Esthederm",
 "day": 26900,
 "night": 26900,
-"stock": 1
+"stock": 1,
+"day_once": 26900,
+"tavan_once": 26900
 },
 {
 "sku": "103548483_15383076",
@@ -1012,7 +1041,9 @@
 "brand": "Institut Esthederm",
 "day": 19130,
 "night": 19130,
-"stock": 1
+"stock": 1,
+"day_once": 19130,
+"tavan_once": 19130
 },
 {
 "sku": "104412536_15383076",
@@ -1020,15 +1051,19 @@
 "brand": "Institut Esthederm",
 "day": 18360,
 "night": 18360,
-"stock": 1
+"stock": 1,
+"day_once": 18360,
+"tavan_once": 18360
 },
 {
 "sku": "117376279_15383076",
 "model": "Institut Esthederm сыворотка Intensive Retinol Oil для лица 15 мл",
 "brand": "Institut Esthederm",
-"day": 31125,
-"night": 31125,
-"stock": 1
+"day": 25480,
+"night": 25480,
+"stock": 1,
+"day_once": 31125,
+"tavan_once": 31125
 },
 {
 "sku": "17600041_15383076",
@@ -1036,7 +1071,9 @@
 "brand": "Institut Esthederm",
 "day": 19270,
 "night": 19270,
-"stock": 1
+"stock": 1,
+"day_once": 19270,
+"tavan_once": 19270
 },
 {
 "sku": "17600042_15383076",
@@ -1044,7 +1081,9 @@
 "brand": "Institut Esthederm",
 "day": 21570,
 "night": 21570,
-"stock": 1
+"stock": 1,
+"day_once": 21570,
+"tavan_once": 21570
 },
 {
 "sku": "117138823_15383076",
@@ -1052,17 +1091,20 @@
 "brand": "Institut Esthederm",
 "day": 15010,
 "night": 15010,
-"stock": 1
+"stock": 1,
+"day_once": 15010,
+"tavan_once": 15010
 },
 {
 "sku": "169714018_15383076",
 "model": "Institut Esthederm сыворотка Intensive Spiruline для лица 30 мл",
 "brand": "Institut Esthederm",
-"day": 18200,
+"day": 15010,
 "night": 15010,
 "stock": 1,
 "pool": "117138823_15383076",
-"gunduz": 15010
+"day_once": 18200,
+"tavan_once": 15010
 },
 {
 "sku": "106366664_15383076",
@@ -1070,7 +1112,9 @@
 "brand": "Institut Esthederm",
 "day": 30800,
 "night": 30800,
-"stock": 1
+"stock": 1,
+"day_once": 30800,
+"tavan_once": 30800
 },
 {
 "sku": "17700011_15383076",
@@ -1078,7 +1122,9 @@
 "brand": "Institut Esthederm",
 "day": 17030,
 "night": 17030,
-"stock": 1
+"stock": 1,
+"day_once": 17030,
+"tavan_once": 17030
 },
 {
 "sku": "165068330_15383076",
@@ -1086,7 +1132,9 @@
 "brand": "Institut Esthederm",
 "day": 21850,
 "night": 21850,
-"stock": 1
+"stock": 1,
+"day_once": 21850,
+"tavan_once": 21850
 },
 {
 "sku": "118002292_15383076",
@@ -1094,7 +1142,9 @@
 "brand": "Institut Esthederm",
 "day": 16890,
 "night": 16890,
-"stock": 1
+"stock": 1,
+"day_once": 16890,
+"tavan_once": 16890
 },
 {
 "sku": "133397321_15383076",
@@ -1102,7 +1152,9 @@
 "brand": "Institut Esthederm",
 "day": 14730,
 "night": 14730,
-"stock": 1
+"stock": 1,
+"day_once": 14730,
+"tavan_once": 14730
 },
 {
 "sku": "24100628_15383076",
@@ -1119,7 +1171,9 @@
 "brand": "Institut Esthederm",
 "day": 11030,
 "night": 11030,
-"stock": 1
+"stock": 1,
+"day_once": 11030,
+"tavan_once": 11030
 },
 {
 "sku": "118002388_15383076",
@@ -1137,7 +1191,9 @@
 "day": 17520,
 "night": 17520,
 "stock": 1,
-"pool": "118002388_15383076"
+"pool": "118002388_15383076",
+"day_once": 17520,
+"tavan_once": 17520
 },
 {
 "sku": "147783147_15383076",
@@ -1153,7 +1209,9 @@
 "brand": "Institut Esthederm",
 "day": 15150,
 "night": 15150,
-"stock": 1
+"stock": 1,
+"day_once": 15150,
+"tavan_once": 15150
 },
 {
 "sku": "164984850_15383076",
@@ -1161,7 +1219,9 @@
 "brand": "Institut Esthederm",
 "day": 13750,
 "night": 13750,
-"stock": 1
+"stock": 1,
+"day_once": 13750,
+"tavan_once": 13750
 },
 {
 "sku": "119989586_15383076",
@@ -1169,7 +1229,9 @@
 "brand": "Institut Esthederm",
 "day": 22060,
 "night": 22060,
-"stock": 1
+"stock": 1,
+"day_once": 22060,
+"tavan_once": 22060
 },
 {
 "sku": "117992951_15383076",
@@ -1276,7 +1338,9 @@
 "brand": "Institut Esthederm",
 "day": 9060,
 "night": 9060,
-"stock": 0
+"stock": 0,
+"day_once": 9060,
+"tavan_once": 9060
 },
 {
 "sku": "147134562_15383076",
@@ -2022,17 +2086,20 @@
 "day": 20900,
 "night": 20900,
 "stock": 1,
-"pool": "152654502_15383076"
+"pool": "152654502_15383076",
+"day_once": 20900,
+"tavan_once": 20900
 },
 {
 "sku": "142486997_15383076",
 "model": "Institut Esthederm Bronz Impulse Aerosol спрей для тела 150 мл",
 "brand": "Institut Esthederm",
-"day": 22300,
+"day": 17870,
 "night": 17870,
 "stock": 1,
 "pool": "152654502_15383076",
-"gunduz": 17870
+"day_once": 22300,
+"tavan_once": 17870
 },
 {
 "sku": "141060371_15383076",
@@ -2629,26 +2696,30 @@
 "brand": "Institut Esthederm",
 "day": 18500,
 "night": 18500,
-"stock": 0
+"stock": 0,
+"day_once": 18500,
+"tavan_once": 18500
 },
 {
 "sku": "148941670_15383076",
 "model": "Institut Esthederm сыворотка Intensive Pro Collagen Serum для лица 30 мл",
 "brand": "Institut Esthederm",
-"day": 20737,
-"night": 16780,
+"day": 16050,
+"night": 16050,
 "stock": 0,
 "pool": "117138798_15383076",
-"gunduz": 16780
+"day_once": 20737,
+"tavan_once": 16780
 },
 {
 "sku": "112317618_15383076",
 "model": "Institut Esthederm крем Lift Repair Absolute Smoothing Cream для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 24900,
+"day": 20730,
 "night": 20730,
 "stock": 0,
-"gunduz": 20730
+"day_once": 24900,
+"tavan_once": 20730
 },
 {
 "sku": "116667671_15383076",
@@ -2674,7 +2745,9 @@
 "day": 24750,
 "night": 24750,
 "stock": 0,
-"pool": "112317618_15383076"
+"pool": "112317618_15383076",
+"day_once": 24750,
+"tavan_once": 24750
 },
 {
 "sku": "175542867_15383076",
@@ -2726,27 +2799,33 @@
 "sku": "19600447_15383076",
 "model": "Маска для лица Institut Esthederm крем Lightening Buffing 75 мл",
 "brand": "Institut Esthederm",
-"day": 17800,
-"night": 17800,
+"day": 14730,
+"night": 14730,
 "stock": 1,
-"pool": "133397321_15383076"
+"pool": "133397321_15383076",
+"day_once": 17800,
+"tavan_once": 17800
 },
 {
 "sku": "19600436_15383076",
 "model": "Institut Esthederm Gentle Deep Pore Cleanser крем 75 мл",
 "brand": "Institut Esthederm",
-"day": 8700,
-"night": 8700,
+"day": 7600,
+"night": 7600,
 "stock": 1,
-"pool": "152687550_15383076"
+"pool": "152687550_15383076",
+"day_once": 8700,
+"tavan_once": 8700
 },
 {
 "sku": "118002366_15383076",
 "model": "Institut Esthederm OSMO MAXI DEMAQ HYDRA 400ML молочко 400 мл",
 "brand": "Institut Esthederm",
-"day": 21800,
-"night": 21800,
-"stock": 0
+"day": 19130,
+"night": 19130,
+"stock": 0,
+"day_once": 21800,
+"tavan_once": 21800
 },
 {
 "sku": "117134933_15383076",
@@ -2754,7 +2833,9 @@
 "brand": "Institut Esthederm",
 "day": 32700,
 "night": 32700,
-"stock": 0
+"stock": 0,
+"day_once": 32700,
+"tavan_once": 32700
 },
 {
 "sku": "116776898_15383076",
@@ -2828,17 +2909,21 @@
 "sku": "118001657_15383076",
 "model": "Institut Esthederm сыворотка INT PROPOLIS+ SAL ACID SÉRUM CONC",
 "brand": "Institut Esthederm",
-"day": 23000,
-"night": 23000,
-"stock": 0
+"day": 18360,
+"night": 18360,
+"stock": 0,
+"day_once": 23000,
+"tavan_once": 23000
 },
 {
 "sku": "181664434_15383076",
 "model": "Institut Esthederm крем NAD+ Cream для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 25500,
-"night": 25500,
-"stock": 0
+"day": 23625,
+"night": 23625,
+"stock": 0,
+"day_once": 25500,
+"tavan_once": 25500
 },
 {
 "sku": "117633414_15383076",
@@ -3165,9 +3250,11 @@
 "sku": "3461020017831",
 "model": "Institut Esthederm Intensive NAD+ сыворотка для лица 30 мл",
 "brand": "institutesthederm",
-"day": 17500,
-"night": 17500,
-"stock": 0
+"day": 14520,
+"night": 14520,
+"stock": 0,
+"day_once": 17500,
+"tavan_once": 17500
 },
 {
 "sku": "182709746_15383076",
@@ -3301,28 +3388,34 @@
 "sku": "148942472_15383076",
 "model": "Institut Esthederm крем Intensive Pro Collagen Crème для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 26900,
-"night": 26900,
+"day": 22340,
+"night": 22340,
 "stock": 0,
-"pool": "3461020002035"
+"pool": "3461020002035",
+"day_once": 26900,
+"tavan_once": 26900
 },
 {
 "sku": "118002045_15383076",
 "model": "Маска для лица Institut Esthederm крем Intensive Hyaluronic 75 мл",
 "brand": "Institut Esthederm",
-"day": 18590,
-"night": 18590,
+"day": 17175,
+"night": 17175,
 "stock": 0,
-"pool": "3461020002998"
+"pool": "3461020002998",
+"day_once": 18590,
+"tavan_once": 18590
 },
 {
 "sku": "106161544_15383076",
 "model": "Маска для лица Institut Esthederm крем Intensive Hyaluronic Mask 75 мл",
 "brand": "Institut Esthederm",
-"day": 18590,
-"night": 18590,
+"day": 14520,
+"night": 14520,
 "stock": 0,
-"pool": "3461020002998"
+"pool": "3461020002998",
+"day_once": 18590,
+"tavan_once": 18590
 },
 {
 "sku": "122097461_15383076",
