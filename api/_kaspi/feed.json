@@ -2687,8 +2687,9 @@
 "model": "Bioderma флюид Photoderm AKN Mat для лица 40 мл",
 "brand": "Bioderma",
 "day": 13080,
-"night": 13080,
-"stock": 0
+"night": 11430,
+"stock": 0,
+"gunduz": 11430
 },
 {
 "sku": "117138798_15383076",
