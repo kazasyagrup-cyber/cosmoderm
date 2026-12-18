@@ -87,13 +87,15 @@ def offers(pid):
         if not j.get('offers') or len(out) >= (j.get('total') or 0): break
     return out
 
-SKU_PID = {'182626': '112596890', '186622': '109450800'}   # standart dışı SKU → gerçek Kaspi kartı (kaspi_rakip.py ile aynı)
+SKU_PID = {'182626': '112596890', '186622': '109450800', '3461020017831': '186695590'}   # standart dışı SKU → gerçek Kaspi kartı (kaspi_rakip.py ile aynı)
 
 feed_txt = open(FEED, encoding='utf-8').read()
 feed = json.loads(feed_txt)
 items = feed['items']
 _GB = feed.get('gunduz_rekabet_bit')
 GUNDUZ_AKTIF = bool(_GB) and datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(_GB)
+_ED = feed.get('est_deneme_bit')   # 18.12: Esthederm %10 kâr denemesi (bitince day_once geri yüklenir)
+EST_DENEME_AKTIF = bool(_ED) and datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(_ED)
 
 def gunduz_hesap(day, ham, offs, cost):
     """16.12: gündüz rekabet fiyatı — gece kuralının eşik öncesi fiyatı (ham), BEEV/Цветная'nın altına inmez, РРЦ'yi (day) geçmez, sonra teslimat eşiği."""
@@ -139,6 +141,32 @@ for it in items:
     if it.get('sabit_gece'):   # 21.10 kullanıcı: elle sabitlenen gece fiyatı (Node A/G/P gündüz −%10, Atoderm Baume 45 2950) — görev DOKUNMAZ
         nedenler['elle sabit'] = nedenler.get('elle sabit', 0) + 1
         continue
+    if EST_DENEME_AKTIF and 'esthederm' in it.get('brand', '').lower() and pid.isdigit() and cost:
+        # 18.12 kullanıcı (1 haftalık deneme, feed.json est_deneme_bit): «%10 kâra in, BEEV ve Цветная altına inme, onlarla aynı olabilirsin;
+        # satış gelmezse eskiye dön». gündüz = gece = max(%10 kâr tabanı, BEEV, Цветная), ama denemeden önceki SATIŞ fiyatını (tavan_once =
+        # o anki gündüz rekabet fiyatı ya da day) ASLA geçmez — deneme yalnız indirir (Цветная BEEV'den pahalıysa fiyat yükselmesin).
+        # Denemeden önceki 'day' → 'day_once'; bitince aşağıda geri yüklenir. MonAmie/diğerleri zemin DEĞİL.
+        if pid not in cache:
+            try: cache[pid] = offers(pid)
+            except Exception as e: cache[pid] = None; hata += 1; print('HATA kart', pid, type(e).__name__)
+            time.sleep(0.3)
+        if cache[pid] is not None:
+            it.setdefault('day_once', it['day']); it.setdefault('tavan_once', int(gold or it['day']))
+            zemin = 0
+            for m in GUNDUZ_ZEMIN:
+                fp = [o['price'] for o in cache[pid] if str(o.get('merchantId')) == m and o.get('price')]
+                if fp: zemin = max(zemin, int(math.ceil(min(fp))))
+            tb = kar_tabani(cost)
+            p = min(max(tb, zemin), it['tavan_once'])
+            if it['day'] != p or it['night'] != p: degisen += 1
+            it['day'] = p; it['night'] = p
+            k = ('Esthederm deneme: BEEV/Цветная fiyatı' if zemin and p == zemin else
+                 'Esthederm deneme: %10 kâr' if p == tb else 'Esthederm deneme: önceki fiyat (taban üstte)')
+            nedenler[k] = nedenler.get(k, 0) + 1
+            continue
+    if not EST_DENEME_AKTIF and 'day_once' in it:   # deneme bitti → denemeden önceki gündüz fiyatına dön, sonra eski kural
+        it['day'] = it.pop('day_once'); it.pop('tavan_once', None); day = it['day']; degisen += 1
+        nedenler['Esthederm deneme bitti → önceki fiyat'] = nedenler.get('Esthederm deneme bitti → önceki fiyat', 0) + 1
     if 'esthederm' in it.get('brand', '').lower() and pid.isdigit() and cost:
         # 22.11 kullanıcı: «Esthederm'de Kaspi'de BEEV ile aynı fiyatta olalım; bizim indirim onunkinden fazla olmasın» (BEEV ay sonuna kadar
         # indirimde; 01–02.12 dönüş fiyatına bakılıp strateji yeniden kararlaştırılacak). gündüz = gece = BEEV (RESMI_ID) canlı fiyatı;
