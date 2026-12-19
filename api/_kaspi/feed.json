@@ -411,15 +411,6 @@
 "gunduz": 13750
 },
 {
-"sku": "119910802_15383076",
-"model": "Bioderma крем Photoderm Cолнцезащитный Spot Age SPF50+ для лица 40 мл",
-"brand": "bioderma",
-"day": 13900,
-"night": 13900,
-"stock": 1,
-"pool": "117992665_780138579"
-},
-{
 "sku": "117085707_15383076",
 "model": "Bioderma крем Photoderm Spot-Age invisible SPF 50+ для лица, для зоны декольте 40 мл",
 "brand": "bioderma",
@@ -873,16 +864,6 @@
 "stock": 1,
 "day_once": 29540,
 "tavan_once": 29540
-},
-{
-"sku": "152687550_15383076",
-"model": "Institut Esthederm крем OSMO CREME DESINCRUSTANTE 75ML для лица 75 мл",
-"brand": "Institut Esthederm",
-"day": 7600,
-"night": 7600,
-"stock": 1,
-"day_once": 7600,
-"tavan_once": 7600
 },
 {
 "sku": "164420665_15383076",
@@ -2080,17 +2061,6 @@
 "gunduz": 4940
 },
 {
-"sku": "119987954_15383076",
-"model": "Institut Esthederm спрей BRONZ IMPULSE Спрей для ровного загара 150 мл",
-"brand": "Institut Esthederm",
-"day": 20900,
-"night": 20900,
-"stock": 1,
-"pool": "152654502_15383076",
-"day_once": 20900,
-"tavan_once": 20900
-},
-{
 "sku": "142486997_15383076",
 "model": "Institut Esthederm Bronz Impulse Aerosol спрей для тела 150 мл",
 "brand": "Institut Esthederm",
@@ -2664,15 +2634,6 @@
 "sabit_gece": true
 },
 {
-"sku": "119839206_15383076",
-"model": "Bioderma крем Photoderm Nude Touch SPF 50+ very light Cолнцезащитный для лица 40 мл",
-"brand": "Bioderma",
-"day": 10296,
-"night": 9990,
-"stock": 0,
-"gunduz": 9990
-},
-{
 "sku": "132466264_15383076",
 "model": "Bioderma Sensibio AR+ Мицеллярный гель мицеллярный гель для снятия макияжа 250 мл",
 "brand": "Bioderma",
@@ -2750,16 +2711,6 @@
 "tavan_once": 24750
 },
 {
-"sku": "175542867_15383076",
-"model": "Bioderma N3401572288297N мицеллярная вода 250 мл",
-"brand": "Bioderma",
-"day": 7900,
-"night": 7900,
-"stock": 0,
-"not": "21.11 kullanıcı: bu kart HEDİYELİ set gösteriyor, bizde hediye yok → ilandan çıkıldı (stok 0, havuzdan ayrıldı)",
-"satis_disi": true
-},
-{
 "sku": "143144514_15383076",
 "model": "Bioderma Atoderm интенсивный гель 500 мл",
 "brand": "Bioderma",
@@ -2813,7 +2764,6 @@
 "day": 7600,
 "night": 7600,
 "stock": 1,
-"pool": "152687550_15383076",
 "day_once": 8700,
 "tavan_once": 8700
 },
@@ -2949,15 +2899,6 @@
 "brand": "Bioderma",
 "day": 13710,
 "night": 13710,
-"stock": 0,
-"sabit_gece": true
-},
-{
-"sku": "140215400_15383076",
-"model": "Bioderma Atoderm Mains & Ongles 50 мл + Photoderm Gel-Crème Après-Soleil 200 мл набор по уходу за лицом унисекс",
-"brand": "Bioderma",
-"day": 12040,
-"night": 12040,
 "stock": 0,
 "sabit_gece": true
 },
@@ -3288,14 +3229,6 @@
 "brand": "Bioderma",
 "day": 12500,
 "night": 12500,
-"stock": 0
-},
-{
-"sku": "119820396_15383076",
-"model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
-"brand": "Bioderma",
-"day": 15900,
-"night": 15900,
 "stock": 0
 },
 {
