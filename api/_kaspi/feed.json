@@ -732,10 +732,10 @@
 "model": "Bioderma Atoderm гель для душа 500 мл гель 500 мл",
 "brand": "Bioderma",
 "day": 12400,
-"night": 10698,
+"night": 9990,
 "stock": 4,
 "pool": "150575248_15383076",
-"gunduz": 10698
+"gunduz": 9990
 },
 {
 "sku": "110884949_15383076",
@@ -2647,9 +2647,8 @@
 "model": "Bioderma флюид Photoderm AKN Mat для лица 40 мл",
 "brand": "Bioderma",
 "day": 13080,
-"night": 11430,
-"stock": 0,
-"gunduz": 11430
+"night": 13080,
+"stock": 0
 },
 {
 "sku": "117138798_15383076",
