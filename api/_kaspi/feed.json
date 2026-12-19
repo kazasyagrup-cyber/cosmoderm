@@ -287,8 +287,7 @@
 "brand": "bioderma",
 "day": 18000,
 "night": 14870,
-"stock": 1,
-"gunduz": 14870
+"stock": 1
 },
 {
 "sku": "116776904_785370437",
@@ -314,8 +313,7 @@
 "brand": "bioderma",
 "day": 12900,
 "night": 11300,
-"stock": 1,
-"gunduz": 11300
+"stock": 1
 },
 {
 "sku": "104596412_814862873",
@@ -812,7 +810,7 @@
 "model": "Bioderma бальзам Cicabio Lip Repair 10 мл",
 "brand": "Bioderma",
 "day": 6000,
-"night": 4780,
+"night": 5950,
 "stock": 4
 },
 {
@@ -890,8 +888,7 @@
 "brand": "Bioderma",
 "day": 15400,
 "night": 13050,
-"stock": 4,
-"gunduz": 13050
+"stock": 4
 },
 {
 "sku": "147974357_15383076",
