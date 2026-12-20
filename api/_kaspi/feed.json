@@ -1664,7 +1664,7 @@
 "model": "Bioderma крем Sebium Hydra, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 10400,
-"night": 9990,
+"night": 9930,
 "stock": 49,
 "pool": "17600059_15383076",
 "kampanya": {
@@ -1673,7 +1673,7 @@
 "bit": "2026-10-27T07:00:00+05:00",
 "not": "24.10 kullanıcı: KZ tatili (Cmt-Pzt) kampanyası, gece+gündüz 9.990; Salı 07:00 kendiliğinden normale döner"
 },
-"gunduz": 9990
+"gunduz": 9930
 },
 {
 "sku": "169409058_15383076",
@@ -2124,10 +2124,10 @@
 "model": "Bioderma лосьон Hydrabio Tonique, тонизирующий лосьон, 250 мл 250 мл",
 "brand": "Bioderma",
 "day": 8400,
-"night": 8098,
+"night": 7950,
 "stock": 4,
 "pool": "102456025_15383076",
-"gunduz": 8098
+"gunduz": 7950
 },
 {
 "sku": "137006776_15383076",
