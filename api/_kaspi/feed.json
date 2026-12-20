@@ -3563,6 +3563,15 @@
 "night": 15900,
 "stock": 2,
 "pool": "169409084_15383076"
+},
+{
+"sku": "144955856_15383076",
+"model": "Bioderma Photoderm Fluide MAX SPF100 флюид 40 мл",
+"brand": "Bioderma",
+"day": 12900,
+"night": 12900,
+"stock": 0,
+"pool": "17600362_15383076"
 }
 ],
 "night_start_ms": 1791550800000,
