@@ -3546,6 +3546,23 @@
 "day": 500,
 "night": 500,
 "stock": 5
+},
+{
+"sku": "169409084_15383076",
+"model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
+"brand": "Bioderma",
+"day": 15900,
+"night": 15900,
+"stock": 2
+},
+{
+"sku": "119715901_15383076",
+"model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
+"brand": "Bioderma",
+"day": 15900,
+"night": 15900,
+"stock": 2,
+"pool": "169409084_15383076"
 }
 ],
 "night_start_ms": 1791550800000,
