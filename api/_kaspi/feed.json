@@ -2562,9 +2562,10 @@
 "model": "Bioderma крем Atoderm Intensive Baume для лица 500 мл",
 "brand": "Bioderma",
 "day": 21900,
-"night": 21900,
+"night": 21850,
 "stock": 0,
-"pool": "169415444_15383076"
+"pool": "169415444_15383076",
+"gunduz": 21850
 },
 {
 "sku": "141060072_15383076",
