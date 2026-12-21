@@ -103,7 +103,8 @@
 "brand": "bioderma",
 "day": 8900,
 "night": 7730,
-"stock": 14
+"stock": 14,
+"gunduz": 7730
 },
 {
 "sku": "17700013_15383076",
@@ -136,7 +137,7 @@
 "day": 11900,
 "night": 9830,
 "stock": 4,
-"gunduz": 9925
+"gunduz": 9830
 },
 {
 "sku": "24100491_779211",
@@ -153,7 +154,8 @@
 "brand": "bioderma",
 "day": 9400,
 "night": 8090,
-"stock": 4
+"stock": 4,
+"gunduz": 8090
 },
 {
 "sku": "141098328_15383076",
@@ -368,9 +370,9 @@
 "model": "Bioderma крем Photoderm Nude Touch Claire Light SPF50+ для лица 50 мл",
 "brand": "bioderma",
 "day": 13400,
-"night": 9940,
+"night": 9990,
 "stock": 1,
-"gunduz": 9990
+"gunduz": 10050
 },
 {
 "sku": "119816497_15383076",
@@ -555,7 +557,7 @@
 "day": 20900,
 "night": 16890,
 "stock": 4,
-"gunduz": 18500
+"gunduz": 16890
 },
 {
 "sku": "672465838_904108902",
@@ -770,7 +772,8 @@
 "brand": "Bioderma",
 "day": 4400,
 "night": 3660,
-"stock": 4
+"stock": 4,
+"gunduz": 3660
 },
 {
 "sku": "101924443_15383076",
@@ -778,7 +781,8 @@
 "brand": "Bioderma",
 "day": 6400,
 "night": 5990,
-"stock": 2
+"stock": 2,
+"gunduz": 5990
 },
 {
 "sku": "138723579_15383076",
@@ -786,7 +790,8 @@
 "brand": "Bioderma",
 "day": 5400,
 "night": 4360,
-"stock": 4
+"stock": 4,
+"gunduz": 4360
 },
 {
 "sku": "152654502_15383076",
@@ -813,7 +818,8 @@
 "brand": "Bioderma",
 "day": 6000,
 "night": 4780,
-"stock": 4
+"stock": 4,
+"gunduz": 4780
 },
 {
 "sku": "163393083_15383076",
@@ -935,7 +941,8 @@
 "brand": "Bioderma",
 "day": 11000,
 "night": 9200,
-"stock": 4
+"stock": 4,
+"gunduz": 9200
 },
 {
 "sku": "102456025_15383076",
@@ -1084,8 +1091,8 @@
 "sku": "106366664_15383076",
 "model": "Institut Esthederm крем-гель Intensive Vitamine C Gel Cream для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 30800,
-"night": 30800,
+"day": 23810,
+"night": 23810,
 "stock": 1,
 "day_once": 30800,
 "tavan_once": 30800
@@ -1212,9 +1219,9 @@
 "model": "Bioderma крем PHOTODERM Creme light для лица 40 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9990,
+"night": 9625,
 "stock": 1,
-"gunduz": 10320
+"gunduz": 9675
 },
 {
 "sku": "119394054_15383076",
@@ -1277,7 +1284,7 @@
 "day": 8400,
 "night": 7390,
 "stock": 1,
-"gunduz": 7500
+"gunduz": 7390
 },
 {
 "sku": "100309098_15383076",
@@ -1357,8 +1364,9 @@
 "model": "Bioderma Sebium Moussant гель 45 мл",
 "brand": "Bioderma",
 "day": 4056,
-"night": 4056,
-"stock": 4
+"night": 3420,
+"stock": 4,
+"gunduz": 3420
 },
 {
 "sku": "21900327_15383076",
@@ -1367,7 +1375,7 @@
 "day": 4500,
 "night": 3730,
 "stock": 4,
-"gunduz": 3800
+"gunduz": 3730
 },
 {
 "sku": "21900307_15383076",
@@ -1456,7 +1464,8 @@
 "brand": "Bioderma",
 "day": 4500,
 "night": 3730,
-"stock": 4
+"stock": 4,
+"gunduz": 3730
 },
 {
 "sku": "21900326_15383076",
@@ -1976,7 +1985,8 @@
 "day": 6400,
 "night": 4920,
 "stock": 4,
-"pool": "102415463_15383076"
+"pool": "102415463_15383076",
+"gunduz": 4920
 },
 {
 "sku": "135135128_15383076",
@@ -1985,7 +1995,8 @@
 "day": 12400,
 "night": 9250,
 "stock": 4,
-"pool": "150575248_15383076"
+"pool": "150575248_15383076",
+"gunduz": 9300
 },
 {
 "sku": "164315518_15383076",
@@ -2679,17 +2690,18 @@
 "model": "Bioderma Atoderm Gel Douche гель для душа 200 мл",
 "brand": "Bioderma",
 "day": 8900,
-"night": 6450,
+"night": 4870,
 "stock": 0,
-"gunduz": 6500
+"gunduz": 4870
 },
 {
 "sku": "119716013_15383076",
 "model": "Bioderma Sebium Gel Moussant Actif гель-мусс 45 мл",
 "brand": "Bioderma",
 "day": 4888,
-"night": 4850,
-"stock": 0
+"night": 4000,
+"stock": 0,
+"gunduz": 4000
 },
 {
 "sku": "134848837_15383076",
@@ -2860,8 +2872,8 @@
 "sku": "181664434_15383076",
 "model": "Institut Esthederm крем NAD+ Cream для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 23625,
-"night": 23625,
+"day": 25500,
+"night": 25500,
 "stock": 0,
 "day_once": 25500,
 "tavan_once": 25500
