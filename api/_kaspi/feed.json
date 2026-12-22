@@ -417,10 +417,10 @@
 "model": "Bioderma крем Photoderm Spot-Age invisible SPF 50+ для лица, для зоны декольте 40 мл",
 "brand": "bioderma",
 "day": 13900,
-"night": 13750,
+"night": 12000,
 "stock": 1,
 "pool": "117992665_780138579",
-"gunduz": 13750
+"gunduz": 12000
 },
 {
 "sku": "153681897_147856586",
@@ -762,9 +762,8 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 11350,
-"stock": 4,
-"gunduz": 11350
+"night": 11400,
+"stock": 4
 },
 {
 "sku": "17600922_15383076",
@@ -1764,10 +1763,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9196,
+"night": 9145,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9196
+"gunduz": 9145
 },
 {
 "sku": "17600094_15383076",
@@ -2840,9 +2839,10 @@
 "model": "Bioderma флюид Photoderm Max SPF100 Cолнцезащитный для лица 40 мл",
 "brand": "Bioderma",
 "day": 12900,
-"night": 12900,
+"night": 11300,
 "stock": 0,
-"pool": "17600362_15383076"
+"pool": "17600362_15383076",
+"gunduz": 11300
 },
 {
 "sku": "119283744_15383076",
