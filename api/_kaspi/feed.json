@@ -850,9 +850,9 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 10946,
+"night": 10942,
 "stock": 4,
-"gunduz": 10946
+"gunduz": 10942
 },
 {
 "sku": "17600922_15383076",
@@ -1852,10 +1852,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9080,
+"night": 9029,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9080
+"gunduz": 9029
 },
 {
 "sku": "17600094_15383076",
@@ -2874,8 +2874,8 @@
 "sku": "117134933_15383076",
 "model": "Institut Esthederm крем EXCELLAGE CREME для лица 50 мл",
 "brand": "Institut Esthederm",
-"day": 26500,
-"night": 26500,
+"day": 32700,
+"night": 32700,
 "stock": 0,
 "day_once": 32700,
 "tavan_once": 32700
