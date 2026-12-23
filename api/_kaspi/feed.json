@@ -556,9 +556,9 @@
 "model": "Bioderma atoderm масло для тела 500 мл",
 "brand": "bioderma",
 "day": 16400,
-"night": 13750,
+"night": 14385,
 "stock": 4,
-"gunduz": 13750
+"gunduz": 14385
 },
 {
 "sku": "138744763_15383076",
@@ -850,9 +850,9 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 10948,
+"night": 11016,
 "stock": 4,
-"gunduz": 10948
+"gunduz": 11016
 },
 {
 "sku": "17600922_15383076",
@@ -1852,10 +1852,9 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 8971,
+"night": 9400,
 "stock": 4,
-"pool": "104596412_814862873",
-"gunduz": 8971
+"pool": "104596412_814862873"
 },
 {
 "sku": "17600094_15383076",
@@ -3654,9 +3653,8 @@
 "model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 15851,
-"stock": 2,
-"gunduz": 15851
+"night": 15900,
+"stock": 2
 },
 {
 "sku": "119715901_15383076",
