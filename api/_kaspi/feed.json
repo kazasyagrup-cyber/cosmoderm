@@ -3605,6 +3605,47 @@
 "night": 12900,
 "stock": 0,
 "pool": "17600362_15383076"
+},
+{
+"sku": "194203861_15383076",
+"model": "Bioderma Atoderm AD Intensive Baume бальзам для тела 200 мл",
+"brand": "Bioderma",
+"day": 15400,
+"night": 15400,
+"stock": 0
+},
+{
+"sku": "187593463_15383076",
+"model": "Bioderma Atoderm AD Intensive Baume интенсивный бальзам против зуда для очень сухой и атопичной кожи 200 мл",
+"brand": "Bioderma",
+"day": 15400,
+"night": 15400,
+"stock": 0,
+"pool": "194203861_15383076"
+},
+{
+"sku": "187783855_15383076",
+"model": "Bioderma SEBIUM KERATO+ SPF30 30мл крем-гель 30 мл",
+"brand": "Bioderma",
+"day": 11900,
+"night": 11900,
+"stock": 0
+},
+{
+"sku": "3701129818572",
+"model": "Bioderma Sebium Gel Moussant Actif гель 400 мл",
+"brand": "Bioderma",
+"day": 16000,
+"night": 16000,
+"stock": 0
+},
+{
+"sku": "3701129807323",
+"model": "Bioderma Atoderm Gel Douche Eco-refill гель 1000 мл",
+"brand": "Bioderma",
+"day": 12400,
+"night": 12400,
+"stock": 0
 }
 ],
 "night_start_ms": 1791550800000,
