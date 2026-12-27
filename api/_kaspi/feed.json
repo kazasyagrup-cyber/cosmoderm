@@ -847,9 +847,9 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 10946,
+"night": 10942,
 "stock": 4,
-"gunduz": 10946
+"gunduz": 10942
 },
 {
 "sku": "17600922_15383076",
@@ -2706,10 +2706,9 @@
 "model": "Institut Esthederm сыворотка Intensive Pro Collagen Serum для лица 30 мл",
 "brand": "Institut Esthederm",
 "day": 20737,
-"night": 16050,
+"night": 20737,
 "stock": 0,
-"pool": "117138798_15383076",
-"gunduz": 16050
+"pool": "117138798_15383076"
 },
 {
 "sku": "112317618_15383076",
