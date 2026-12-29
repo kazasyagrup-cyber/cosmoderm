@@ -22,8 +22,7 @@
 "brand": "Bioderma",
 "day": 15900,
 "night": 13400,
-"stock": 2,
-"gunduz": 13400
+"stock": 2
 },
 {
 "sku": "101924408_911316498",
@@ -31,8 +30,7 @@
 "brand": "Bioderma",
 "day": 9400,
 "night": 8090,
-"stock": 2,
-"gunduz": 8090
+"stock": 2
 },
 {
 "sku": "149551642_15383076",
@@ -58,8 +56,7 @@
 "brand": "Bioderma",
 "day": 9400,
 "night": 8090,
-"stock": 2,
-"gunduz": 8090
+"stock": 2
 },
 {
 "sku": "17700783_659590",
@@ -67,8 +64,7 @@
 "brand": "bioderma",
 "day": 16900,
 "night": 14100,
-"stock": 19,
-"gunduz": 14100
+"stock": 19
 },
 {
 "sku": "168937926_15383076",
@@ -93,8 +89,7 @@
 "brand": "bioderma",
 "day": 14700,
 "night": 12560,
-"stock": 19,
-"gunduz": 12560
+"stock": 19
 },
 {
 "sku": "182626",
@@ -102,8 +97,7 @@
 "brand": "bioderma",
 "day": 8900,
 "night": 7730,
-"stock": 14,
-"gunduz": 7730
+"stock": 14
 },
 {
 "sku": "17700013_15383076",
@@ -134,8 +128,7 @@
 "brand": "bioderma",
 "day": 11900,
 "night": 9830,
-"stock": 4,
-"gunduz": 9830
+"stock": 4
 },
 {
 "sku": "24100491_779211",
@@ -143,8 +136,7 @@
 "brand": "bioderma",
 "day": 8900,
 "night": 7730,
-"stock": 29,
-"gunduz": 7730
+"stock": 29
 },
 {
 "sku": "104103847_576733923",
@@ -186,8 +178,7 @@
 "brand": "bioderma",
 "day": 10900,
 "night": 9130,
-"stock": 19,
-"gunduz": 9130
+"stock": 19
 },
 {
 "sku": "143144508_15383076",
@@ -213,8 +204,7 @@
 "brand": "bioderma",
 "day": 11900,
 "night": 9830,
-"stock": 14,
-"gunduz": 9830
+"stock": 14
 },
 {
 "sku": "131462171_342517855",
@@ -222,8 +212,7 @@
 "brand": "bioderma",
 "day": 11400,
 "night": 9480,
-"stock": 29,
-"gunduz": 9480
+"stock": 29
 },
 {
 "sku": "17600091_15383076",
@@ -276,8 +265,7 @@
 "brand": "bioderma",
 "day": 10900,
 "night": 9130,
-"stock": 9,
-"gunduz": 9130
+"stock": 9
 },
 {
 "sku": "100309236_391253203",
@@ -285,8 +273,7 @@
 "brand": "bioderma",
 "day": 18000,
 "night": 14870,
-"stock": 1,
-"gunduz": 14870
+"stock": 1
 },
 {
 "sku": "116776904_785370437",
@@ -294,8 +281,7 @@
 "brand": "bioderma",
 "day": 11500,
 "night": 9550,
-"stock": 1,
-"gunduz": 9550
+"stock": 1
 },
 {
 "sku": "141098340_15383076",
@@ -312,8 +298,7 @@
 "brand": "bioderma",
 "day": 12900,
 "night": 11300,
-"stock": 1,
-"gunduz": 11300
+"stock": 1
 },
 {
 "sku": "104596412_814862873",
@@ -321,8 +306,7 @@
 "brand": "bioderma",
 "day": 9400,
 "night": 8090,
-"stock": 4,
-"gunduz": 8090
+"stock": 4
 },
 {
 "sku": "105802986_709319647",
@@ -330,8 +314,7 @@
 "brand": "bioderma",
 "day": 18400,
 "night": 15150,
-"stock": 4,
-"gunduz": 15150
+"stock": 4
 },
 {
 "sku": "168953562_15383076",
@@ -349,8 +332,7 @@
 "brand": "bioderma",
 "day": 17900,
 "night": 14800,
-"stock": 4,
-"gunduz": 14800
+"stock": 4
 },
 {
 "sku": "147496132_15383076",
@@ -367,8 +349,7 @@
 "brand": "bioderma",
 "day": 13400,
 "night": 9990,
-"stock": 1,
-"gunduz": 10050
+"stock": 1
 },
 {
 "sku": "119816497_15383076",
@@ -395,8 +376,7 @@
 "brand": "bioderma",
 "day": 13900,
 "night": 12000,
-"stock": 1,
-"gunduz": 12000
+"stock": 1
 },
 {
 "sku": "17601067_15383076",
@@ -544,8 +524,7 @@
 "brand": "bioderma",
 "day": 12400,
 "night": 10960,
-"stock": 9,
-"gunduz": 10960
+"stock": 9
 },
 {
 "sku": "137699418_893299201",
@@ -563,8 +542,7 @@
 "day": 16400,
 "night": 13750,
 "stock": 4,
-"pool": "137699418_893299201",
-"gunduz": 13750
+"pool": "137699418_893299201"
 },
 {
 "sku": "17600051_15383076",
@@ -590,8 +568,7 @@
 "brand": "bioderma",
 "day": 8900,
 "night": 7730,
-"stock": 4,
-"gunduz": 7730
+"stock": 4
 },
 {
 "sku": "21900355_139862",
@@ -640,8 +617,7 @@
 "brand": "bioderma",
 "day": 20900,
 "night": 16890,
-"stock": 4,
-"gunduz": 16890
+"stock": 4
 },
 {
 "sku": "672465838_904108902",
@@ -665,8 +641,7 @@
 "brand": "bioderma",
 "day": 15000,
 "night": 12770,
-"stock": 4,
-"gunduz": 12770
+"stock": 4
 },
 {
 "sku": "131512476_861368864",
@@ -691,8 +666,7 @@
 "brand": "bioderma",
 "day": 17900,
 "night": 14800,
-"stock": 4,
-"gunduz": 14800
+"stock": 4
 },
 {
 "sku": "153681896_951101467",
@@ -725,8 +699,7 @@
 "brand": "bioderma",
 "day": 11900,
 "night": 9830,
-"stock": 1,
-"gunduz": 9830
+"stock": 1
 },
 {
 "sku": "132481168_343538194",
@@ -761,8 +734,7 @@
 "brand": "bioderma",
 "day": 13900,
 "night": 12000,
-"stock": 9,
-"gunduz": 12000
+"stock": 9
 },
 {
 "sku": "121657456_404466181",
@@ -841,9 +813,9 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 10942,
+"night": 10939,
 "stock": 4,
-"gunduz": 10942
+"gunduz": 10939
 },
 {
 "sku": "17600922_15383076",
@@ -859,8 +831,7 @@
 "brand": "Bioderma",
 "day": 6400,
 "night": 5990,
-"stock": 2,
-"gunduz": 5990
+"stock": 2
 },
 {
 "sku": "138723579_15383076",
@@ -868,8 +839,7 @@
 "brand": "Bioderma",
 "day": 5400,
 "night": 4360,
-"stock": 4,
-"gunduz": 4360
+"stock": 4
 },
 {
 "sku": "152654502_15383076",
@@ -893,17 +863,15 @@
 "brand": "Bioderma",
 "day": 6000,
 "night": 4780,
-"stock": 4,
-"gunduz": 4780
+"stock": 4
 },
 {
 "sku": "163393083_15383076",
 "model": "Bioderma Cicabio Mains/Hands крем для рук 50 мл",
 "brand": "Bioderma",
 "day": 8200,
-"night": 7250,
-"stock": 4,
-"gunduz": 7250
+"night": 8150,
+"stock": 4
 },
 {
 "sku": "117134931_15383076",
@@ -952,10 +920,9 @@
 "model": "Bioderma Hydrabio Legere Увлажняющий крем для обезвоженной кожи 40 мл крем для рук 40 г",
 "brand": "Bioderma",
 "day": 15400,
-"night": 13050,
+"night": 15350,
 "stock": 4,
-"pool": "164420665_15383076",
-"gunduz": 13050
+"pool": "164420665_15383076"
 },
 {
 "sku": "163571039_15383076",
@@ -963,8 +930,7 @@
 "brand": "Bioderma",
 "day": 15400,
 "night": 13050,
-"stock": 4,
-"gunduz": 13050
+"stock": 4
 },
 {
 "sku": "147974357_15383076",
@@ -972,8 +938,7 @@
 "brand": "Bioderma",
 "day": 14400,
 "night": 12350,
-"stock": 4,
-"gunduz": 12350
+"stock": 4
 },
 {
 "sku": "168937462_15383076",
@@ -998,8 +963,7 @@
 "brand": "Bioderma",
 "day": 7900,
 "night": 7040,
-"stock": 4,
-"gunduz": 7040
+"stock": 4
 },
 {
 "sku": "21900214_15383076",
@@ -1007,8 +971,7 @@
 "brand": "Bioderma",
 "day": 11000,
 "night": 9200,
-"stock": 4,
-"gunduz": 9200
+"stock": 4
 },
 {
 "sku": "102456025_15383076",
@@ -1016,8 +979,7 @@
 "brand": "Bioderma",
 "day": 8400,
 "night": 7390,
-"stock": 4,
-"gunduz": 7390
+"stock": 4
 },
 {
 "sku": "118001624_15383076",
@@ -1250,9 +1212,8 @@
 "model": "Bioderma крем PHOTODERM Creme light для лица 40 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9625,
-"stock": 1,
-"gunduz": 9675
+"night": 11400,
+"stock": 1
 },
 {
 "sku": "119394054_15383076",
@@ -1268,8 +1229,7 @@
 "brand": "Bioderma",
 "day": 8400,
 "night": 7390,
-"stock": 1,
-"gunduz": 7390
+"stock": 1
 },
 {
 "sku": "169409118_15383076",
@@ -1304,8 +1264,7 @@
 "brand": "Bioderma",
 "day": 11800,
 "night": 9760,
-"stock": 1,
-"gunduz": 9760
+"stock": 1
 },
 {
 "sku": "112805555_15383076",
@@ -1321,8 +1280,7 @@
 "brand": "Bioderma",
 "day": 22500,
 "night": 18010,
-"stock": 1,
-"gunduz": 18010
+"stock": 1
 },
 {
 "sku": "147495818_15383076",
@@ -1355,8 +1313,7 @@
 "brand": "Bioderma",
 "day": 18600,
 "night": 15290,
-"stock": 4,
-"gunduz": 15290
+"stock": 4
 },
 {
 "sku": "164128840_15383076",
@@ -1423,8 +1380,7 @@
 "brand": "Bioderma",
 "day": 8400,
 "night": 7390,
-"stock": 4,
-"gunduz": 7390
+"stock": 4
 },
 {
 "sku": "161061835_15383076",
@@ -1432,8 +1388,7 @@
 "brand": "Bioderma",
 "day": 14700,
 "night": 12560,
-"stock": 4,
-"gunduz": 12560
+"stock": 4
 },
 {
 "sku": "142545077_15383076",
@@ -1441,8 +1396,7 @@
 "brand": "Bioderma",
 "day": 10900,
 "night": 9130,
-"stock": 1,
-"gunduz": 9130
+"stock": 1
 },
 {
 "sku": "145209260_15383076",
@@ -1486,8 +1440,7 @@
 "brand": "Bioderma",
 "day": 4500,
 "night": 3730,
-"stock": 4,
-"gunduz": 3730
+"stock": 4
 },
 {
 "sku": "21900326_15383076",
@@ -1520,8 +1473,7 @@
 "brand": "Bioderma",
 "day": 8700,
 "night": 7600,
-"stock": 1,
-"gunduz": 7600
+"stock": 1
 },
 {
 "sku": "116785619_15383076",
@@ -1547,8 +1499,7 @@
 "brand": "Bioderma",
 "day": 8400,
 "night": 7390,
-"stock": 4,
-"gunduz": 7390
+"stock": 4
 },
 {
 "sku": "157526560_15383076",
@@ -1783,10 +1734,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9247,
+"night": 9196,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9247
+"gunduz": 9196
 },
 {
 "sku": "17600094_15383076",
@@ -1851,8 +1802,7 @@
 "day": 8900,
 "night": 7730,
 "stock": 4,
-"pool": "186622",
-"gunduz": 7730
+"pool": "186622"
 },
 {
 "sku": "167609094_15383076",
@@ -2012,8 +1962,7 @@
 "day": 12400,
 "night": 9250,
 "stock": 4,
-"pool": "150575248_15383076",
-"gunduz": 9300
+"pool": "150575248_15383076"
 },
 {
 "sku": "164315518_15383076",
@@ -2474,8 +2423,7 @@
 "day": 11000,
 "night": 9200,
 "stock": 4,
-"pool": "21900328_15383076",
-"gunduz": 9200
+"pool": "21900328_15383076"
 },
 {
 "sku": "157517624_15383076",
