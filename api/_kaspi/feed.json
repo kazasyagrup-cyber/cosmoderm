@@ -85,8 +85,7 @@
 "brand": "bioderma",
 "day": 11900,
 "night": 9830,
-"stock": 4,
-"gunduz": 9830
+"stock": 4
 },
 {
 "sku": "106940502_425795",
@@ -127,8 +126,7 @@
 "bas": "2026-10-24T08:45:00+05:00",
 "bit": "2026-10-27T07:00:00+05:00",
 "not": "24.10 kullanıcı: KZ tatili (Cmt-Pzt) kampanyası, gece+gündüz 9.990; Salı 07:00 kendiliğinden normale döner"
-},
-"gunduz": 8780
+}
 },
 {
 "sku": "101924457_597309",
@@ -154,8 +152,7 @@
 "brand": "bioderma",
 "day": 9400,
 "night": 8090,
-"stock": 4,
-"gunduz": 8090
+"stock": 4
 },
 {
 "sku": "141098328_15383076",
@@ -172,8 +169,7 @@
 "brand": "bioderma",
 "day": 10900,
 "night": 9130,
-"stock": 9,
-"gunduz": 9130
+"stock": 9
 },
 {
 "sku": "143144509_15383076",
@@ -738,8 +734,7 @@
 "brand": "bioderma",
 "day": 8400,
 "night": 7390,
-"stock": 4,
-"gunduz": 7390
+"stock": 4
 },
 {
 "sku": "17600093_15383076",
@@ -802,8 +797,7 @@
 "brand": "Bioderma",
 "day": 5400,
 "night": 4360,
-"stock": 4,
-"gunduz": 4360
+"stock": 4
 },
 {
 "sku": "150575248_15383076",
@@ -847,9 +841,9 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 10946,
+"night": 10942,
 "stock": 4,
-"gunduz": 10946
+"gunduz": 10942
 },
 {
 "sku": "17600922_15383076",
@@ -891,8 +885,7 @@
 "brand": "Bioderma",
 "day": 10900,
 "night": 9130,
-"stock": 2,
-"gunduz": 9130
+"stock": 2
 },
 {
 "sku": "163393061_15383076",
@@ -997,8 +990,7 @@
 "brand": "Bioderma",
 "day": 4500,
 "night": 3730,
-"stock": 4,
-"gunduz": 3730
+"stock": 4
 },
 {
 "sku": "21900206_15383076",
@@ -1193,8 +1185,7 @@
 "brand": "Bioderma",
 "day": 11400,
 "night": 9480,
-"stock": 2,
-"gunduz": 9480
+"stock": 2
 },
 {
 "sku": "106563801_15383076",
@@ -1269,8 +1260,7 @@
 "brand": "Bioderma",
 "day": 11900,
 "night": 9830,
-"stock": 1,
-"gunduz": 9830
+"stock": 1
 },
 {
 "sku": "119324660_15383076",
@@ -1323,8 +1313,7 @@
 "brand": "Bioderma",
 "day": 8400,
 "night": 7390,
-"stock": 1,
-"gunduz": 7390
+"stock": 1
 },
 {
 "sku": "100309098_15383076",
@@ -1350,8 +1339,7 @@
 "day": 16000,
 "night": 13470,
 "stock": 1,
-"pool": "147495818_15383076",
-"gunduz": 13470
+"pool": "147495818_15383076"
 },
 {
 "sku": "121660532_15383076",
@@ -1376,8 +1364,7 @@
 "brand": "Bioderma",
 "day": 14900,
 "night": 12700,
-"stock": 11,
-"gunduz": 12700
+"stock": 11
 },
 {
 "sku": "148697930_15383076",
@@ -1412,8 +1399,7 @@
 "brand": "Bioderma",
 "day": 4500,
 "night": 3730,
-"stock": 4,
-"gunduz": 3730
+"stock": 4
 },
 {
 "sku": "21900307_15383076",
@@ -1421,8 +1407,7 @@
 "brand": "Bioderma",
 "day": 7900,
 "night": 7040,
-"stock": 4,
-"gunduz": 7040
+"stock": 4
 },
 {
 "sku": "21900328_15383076",
@@ -1484,8 +1469,7 @@
 "day": 15900,
 "night": 13400,
 "stock": 23,
-"pool": "145209260_15383076",
-"gunduz": 13400
+"pool": "145209260_15383076"
 },
 {
 "sku": "168937461_15383076",
@@ -1511,8 +1495,7 @@
 "brand": "Bioderma",
 "day": 7900,
 "night": 7040,
-"stock": 9,
-"gunduz": 7040
+"stock": 9
 },
 {
 "sku": "21900212_15383076",
@@ -1520,8 +1503,7 @@
 "brand": "Bioderma",
 "day": 11000,
 "night": 9200,
-"stock": 9,
-"gunduz": 9200
+"stock": 9
 },
 {
 "sku": "173999679_15383076",
@@ -1583,8 +1565,7 @@
 "brand": "Bioderma",
 "day": 8900,
 "night": 7730,
-"stock": 4,
-"gunduz": 7730
+"stock": 4
 },
 {
 "sku": "143144507_15383076",
@@ -1802,10 +1783,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9298,
+"night": 9247,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9298
+"gunduz": 9247
 },
 {
 "sku": "17600094_15383076",
@@ -1823,8 +1804,7 @@
 "brand": "bioderma",
 "day": 12900,
 "night": 11300,
-"stock": 11,
-"gunduz": 11300
+"stock": 11
 },
 {
 "sku": "143144542_15383076",
@@ -1947,8 +1927,7 @@
 "day": 17900,
 "night": 14800,
 "stock": 4,
-"pool": "131512476_861368864",
-"gunduz": 14800
+"pool": "131512476_861368864"
 },
 {
 "sku": "132792449_15383076",
@@ -2205,8 +2184,7 @@
 "day": 11900,
 "night": 9830,
 "stock": 1,
-"pool": "167402598_15383076",
-"gunduz": 9830
+"pool": "167402598_15383076"
 },
 {
 "sku": "143144505_15383076",
@@ -2680,8 +2658,7 @@
 "brand": "Bioderma",
 "day": 10400,
 "night": 8780,
-"stock": 0,
-"gunduz": 8780
+"stock": 0
 },
 {
 "sku": "17700614_15383076",
@@ -3593,7 +3570,7 @@
 "night": 13400,
 "stock": 2,
 "pool": "169409084_15383076",
-"gunduz": 13400
+"gunduz": 14900
 },
 {
 "sku": "144955856_15383076",
