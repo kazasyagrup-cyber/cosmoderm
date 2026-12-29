@@ -1,0 +1,26 @@
+# 29.12.2026: 1 Ocak 2027'de sabit sayfa/feed metinleri −15% КРАСОТА'ya geçer (sitenin canlı kısmı app.js/i18n.js'te tarihle kendiliğinden geçer).
+name: Kampanya geçişi
+on:
+  schedule: # 00:05, 01:05, 03:05, 08:05 Almatı — zamanlayıcı gecikirse yedekler; ikinci tur boş geçer
+    - cron: '5 19,20,22 31 12 *'
+    - cron: '5 3 1 1 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gecis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: master }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: |
+          m=$((10#$(date +%M))); if [ $m -ge 42 ] && [ $m -le 56 ]; then sleep $(( (57 - m) * 60 )); fi   # kaspi-gece penceresi
+          git config user.name kazasyagrup; git config user.email kazasyagrup@gmail.com
+          git pull -q --rebase origin master
+          node scripts/kampanya-2027.js
+          git add -A; git diff --cached --quiet && { echo "değişiklik yok"; exit 0; }
+          git commit -q -m "Kampanya: 01.01.2027 itibariyla КРАСОТА -15%"
+          for i in 1 2 3; do git pull -q --rebase origin master && git push -q origin HEAD:master && exit 0; sleep 15; done; exit 1

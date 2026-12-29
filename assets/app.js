@@ -184,9 +184,10 @@
   // Aktif indirim kodu - zaman zaman degisecek/yenilenecek, sadece bu blogu
   // guncelle (brands: data.js -> brands id'leri, hangi markalara indirim uygulanacak).
   const ACTIVE_PROMO = {
-    code: "НОВЫЙГОД", // 15.12.2026 kullanıcı: yeni yıl kodu −20% (Rusça; «yeniyil Türkçe olmasın»); NAOS kodu kaldırıldı
-    aliases: ["ЖАҢАЖЫЛ", "ЖАНАЖЫЛ"], // Kazakça yazan da indirimi alır (ekranda görünmez)
-    discountPercent: 20,
+    // 29.12.2026 kullanıcı: 1 Ocak 2027 00:00 (Almatı) itibarıyla yeni slogan + −15%; kendiliğinden geçer.
+    ...(Date.now() >= Date.parse("2027-01-01T00:00:00+05:00")
+      ? { code: "КРАСОТА", aliases: ["СҰЛУЛЫҚ", "СУЛУЛЫК", "KRASOTA"], discountPercent: 15, icon: "✨", seasonal: false }
+      : { code: "НОВЫЙГОД", aliases: ["ЖАҢАЖЫЛ", "ЖАНАЖЫЛ"], discountPercent: 20, icon: "🎄", seasonal: true }),
     brands: ["bioderma", "institut-esthederm"]
   };
 
@@ -726,7 +727,7 @@
       <div class="promo-info">
         ${
           showPromoRibbon
-            ? `<div class="promo-discount-ribbon"><span class="promo-ribbon-icon" aria-hidden="true">🎄</span> ${t("promo.discountRibbon").replace(
+            ? `<div class="promo-discount-ribbon"><span class="promo-ribbon-icon" aria-hidden="true">${ACTIVE_PROMO.icon}</span> ${t("promo.discountRibbon").replace(
                 "{percent}",
                 ACTIVE_PROMO.discountPercent
               )} <span class="promo-ribbon-code">${ACTIVE_PROMO.code}</span></div>`
@@ -1187,6 +1188,9 @@
     if (!banner) return;
     const codeBtn = document.getElementById("ny-code");
     const copied = document.getElementById("ny-copied");
+    const big = banner.querySelector(".ny-pill-big");
+    if (big) big.textContent = `−${ACTIVE_PROMO.discountPercent}%`;
+    if (!ACTIVE_PROMO.seasonal) { banner.classList.add("ny-genel"); banner.setAttribute("aria-label", t("ny.until")); }
     if (codeBtn) {
       codeBtn.textContent = ACTIVE_PROMO.code;
       codeBtn.addEventListener("click", () => {
@@ -1196,6 +1200,7 @@
         if (el.promoInput) el.promoInput.value = ACTIVE_PROMO.code;
       });
     }
+    if (!ACTIVE_PROMO.seasonal) return; // yeni yıl süsü/kar yok
     const canvas = document.getElementById("ny-snow");
     if (!canvas || !canvas.getContext) return;
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;

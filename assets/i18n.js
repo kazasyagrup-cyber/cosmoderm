@@ -205,3 +205,21 @@ window.UI_I18N = {
     "promo.discountRibbon": "Промокод бойынша {percent}% жеңілдік"
   }
 };
+
+// 29.12.2026: 1 Ocak 2027 (Almatı) itibarıyla kampanya metinleri — app.js ACTIVE_PROMO ile aynı tarih.
+if (Date.now() >= Date.parse("2027-01-01T00:00:00+05:00")) {
+  Object.assign(window.UI_I18N.ru, {
+    "trust.promoNY": "✨ Красота начинается с заботы о коже: −15% по промокоду КРАСОТА на Bioderma и Institut Esthederm",
+    "ny.title": "Красота начинается с заботы о коже",
+    "ny.delivery": "Доставка по всему Казахстану, 1–5 дней",
+    "ny.until": "Специальное предложение для сайта",
+    "marketplace.siteOffer": "−15% по коду КРАСОТА — предложение для сайта"
+  });
+  Object.assign(window.UI_I18N.kz, {
+    "trust.promoNY": "✨ Сұлулық теріге қамқорлықтан басталады: КРАСОТА промокодымен Bioderma және Institut Esthederm өнімдеріне −15%",
+    "ny.title": "Сұлулық теріге қамқорлықтан басталады",
+    "ny.delivery": "Бүкіл Қазақстан бойынша жеткізу, 1–5 күн",
+    "ny.until": "Сайтқа арналған арнайы ұсыныс",
+    "marketplace.siteOffer": "КРАСОТА коды −15% — сайтқа арналған ұсыныс"
+  });
+}

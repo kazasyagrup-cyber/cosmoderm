@@ -2383,3 +2383,7 @@ a.announce-item-soon:focus-visible {
   .ny-pill-code { flex-direction: column; gap: .3rem; }
 }
 @media (prefers-reduced-motion: reduce) { .ny-aurora span, .ny-sway, .ny-title, .ny-code { animation: none; } }
+
+/* 01.01.2027'den itibaren aynı afiş, yeni yıl süsleri olmadan */
+.ny-genel .ny-orn, .ny-genel .ny-snow { display: none; }
+.ny-genel { background: linear-gradient(125deg, #0b2a4a 0%, #14506b 50%, #4a2a66 100%); }
