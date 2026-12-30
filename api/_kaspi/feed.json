@@ -1734,10 +1734,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9247,
+"night": 9196,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9247
+"gunduz": 9196
 },
 {
 "sku": "17600094_15383076",
@@ -1970,9 +1970,10 @@
 "model": "Bioderma Atoderm интенсивный гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 11400,
+"night": 9680,
 "stock": 4,
-"pool": "17600911_15383076"
+"pool": "17600911_15383076",
+"gunduz": 9680
 },
 {
 "sku": "143144512_15383076",
