@@ -542,7 +542,8 @@
 "day": 16400,
 "night": 13750,
 "stock": 4,
-"pool": "137699418_893299201"
+"pool": "137699418_893299201",
+"gunduz": 13750
 },
 {
 "sku": "17600051_15383076",
@@ -1754,7 +1755,7 @@
 "model": "Bioderma Atoderm Creme Ultra Nourishing для лица и тела 500 мл",
 "brand": "bioderma",
 "day": 12900,
-"night": 12205,
+"night": 11300,
 "stock": 11
 },
 {
