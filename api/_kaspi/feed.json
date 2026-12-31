@@ -786,10 +786,9 @@
 "model": "Bioderma Atoderm гель для душа 500 мл гель 500 мл",
 "brand": "Bioderma",
 "day": 12400,
-"night": 9990,
+"night": 12400,
 "stock": 4,
-"pool": "150575248_15383076",
-"gunduz": 9990
+"pool": "150575248_15383076"
 },
 {
 "sku": "110884949_15383076",
@@ -1404,9 +1403,9 @@
 "model": "Bioderma Sensibio Gel Moussant гель-мусс 500 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 13507,
+"night": 15850,
 "stock": 23,
-"gunduz": 13507
+"gunduz": 15850
 },
 {
 "sku": "153804225_15383076",
