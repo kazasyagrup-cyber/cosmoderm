@@ -1735,10 +1735,9 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9094,
+"night": 9400,
 "stock": 4,
-"pool": "104596412_814862873",
-"gunduz": 9094
+"pool": "104596412_814862873"
 },
 {
 "sku": "17600094_15383076",
@@ -1971,10 +1970,9 @@
 "model": "Bioderma Atoderm интенсивный гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9680,
+"night": 11400,
 "stock": 4,
-"pool": "17600911_15383076",
-"gunduz": 9680
+"pool": "17600911_15383076"
 },
 {
 "sku": "143144512_15383076",
@@ -2200,10 +2198,10 @@
 "model": "Bioderma Sebium H2O для чувствительной кожи мицеллярная вода 250 мл",
 "brand": "Bioderma",
 "day": 7900,
-"night": 7040,
+"night": 7442,
 "stock": 4,
 "pool": "21900307_15383076",
-"gunduz": 7040
+"gunduz": 7442
 },
 {
 "sku": "143144860_15383076",
@@ -3509,9 +3507,8 @@
 "model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 15851,
-"stock": 2,
-"gunduz": 15851
+"night": 15900,
+"stock": 2
 },
 {
 "sku": "119715901_15383076",
