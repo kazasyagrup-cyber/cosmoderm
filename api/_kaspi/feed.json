@@ -96,7 +96,7 @@
 "model": "Bioderma крем Atoderm Creme Ultra для лица 200 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 7730,
+"night": 7950,
 "stock": 14
 },
 {
@@ -135,7 +135,7 @@
 "model": "Bioderma Node DS+ для лечения шампунь 125 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 7730,
+"night": 8850,
 "stock": 29
 },
 {
@@ -280,7 +280,7 @@
 "model": "Bioderma Sensibio масло для снятия макияжа 150 мл",
 "brand": "bioderma",
 "day": 11500,
-"night": 9550,
+"night": 11450,
 "stock": 1
 },
 {
@@ -321,10 +321,10 @@
 "model": "Bioderma Atoderm Gel Moussant гель 1000 мл",
 "brand": "bioderma",
 "day": 18400,
-"night": 15150,
+"night": 18247,
 "stock": 4,
 "pool": "105802986_709319647",
-"gunduz": 15150
+"gunduz": 18247
 },
 {
 "sku": "116776896_001634553",
@@ -348,7 +348,7 @@
 "model": "Bioderma крем Photoderm Nude Touch Claire Light SPF50+ для лица 50 мл",
 "brand": "bioderma",
 "day": 13400,
-"night": 9990,
+"night": 13300,
 "stock": 1
 },
 {
@@ -393,10 +393,10 @@
 "model": "Bioderma крем Photoderm Spot-Age invisible SPF 50+ для лица, для зоны декольте 40 мл",
 "brand": "bioderma",
 "day": 13900,
-"night": 12000,
+"night": 13750,
 "stock": 1,
 "pool": "117992665_780138579",
-"gunduz": 12000
+"gunduz": 13750
 },
 {
 "sku": "153681897_147856586",
@@ -641,7 +641,7 @@
 "model": "Bioderma Sensibio H2O мицеллярная вода 850 мл",
 "brand": "bioderma",
 "day": 15000,
-"night": 12770,
+"night": 14790,
 "stock": 4
 },
 {
@@ -750,19 +750,19 @@
 "model": "Institut Esthederm сыворотка Age Proteom для лица 30 мл",
 "brand": "institutesthederm",
 "day": 24500,
-"night": 19410,
+"night": 24450,
 "stock": 2,
 "pool": "121657456_404466181",
-"gunduz": 19410
+"gunduz": 24450
 },
 {
 "sku": "102415463_15383076",
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 4920,
+"night": 6350,
 "stock": 4,
-"gunduz": 4920
+"gunduz": 6350
 },
 {
 "sku": "118011082_15383076",
@@ -777,9 +777,9 @@
 "model": "Bioderma Atoderm Gel Douche гель 500 мл",
 "brand": "Bioderma",
 "day": 12400,
-"night": 9250,
+"night": 12299,
 "stock": 4,
-"gunduz": 9250
+"gunduz": 12299
 },
 {
 "sku": "168888011_15383076",
@@ -1220,7 +1220,7 @@
 "model": "Bioderma крем PHOTODERM Cолнцезащитный минеральный Cover touch светлый тон SPF50+ для лица 40 мл",
 "brand": "Bioderma",
 "day": 11900,
-"night": 9830,
+"night": 11850,
 "stock": 1
 },
 {
@@ -1532,10 +1532,10 @@
 "model": "Bioderma крем Sensibio Ds+ Soothing Purifying Cream Sensitive Skin для лица 40 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 7730,
+"night": 8840,
 "stock": 4,
 "pool": "17600092_15383076",
-"gunduz": 7730
+"gunduz": 8840
 },
 {
 "sku": "143137986_15383076",
@@ -1616,10 +1616,10 @@
 "model": "Bioderma крем-сыворотка Sebium Pore Refiner для лица 30 мл",
 "brand": "bioderma",
 "day": 10900,
-"night": 9130,
+"night": 9948,
 "stock": 9,
 "pool": "17700013_15383076",
-"gunduz": 9130
+"gunduz": 9948
 },
 {
 "sku": "104087775_15383076",
@@ -1753,7 +1753,7 @@
 "model": "Bioderma Atoderm Creme Ultra Nourishing для лица и тела 500 мл",
 "brand": "bioderma",
 "day": 12900,
-"night": 11300,
+"night": 12850,
 "stock": 11
 },
 {
@@ -1836,10 +1836,10 @@
 "model": "Bioderma Sensibio gel гель-мусс 200 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 9830,
+"night": 11850,
 "stock": 29,
 "pool": "21900355_139862",
-"gunduz": 9830
+"gunduz": 11850
 },
 {
 "sku": "141098372_15383076",
@@ -1874,7 +1874,7 @@
 "model": "Bioderma сыворотка Sensibio AR+ BI сыворотка для лица 30 мл",
 "brand": "bioderma",
 "day": 17900,
-"night": 14800,
+"night": 17850,
 "stock": 4,
 "pool": "131512476_861368864"
 },
@@ -2035,10 +2035,10 @@
 "model": "Institut Esthederm Bronz Impulse Aerosol спрей для тела 150 мл",
 "brand": "Institut Esthederm",
 "day": 22300,
-"night": 17870,
+"night": 22250,
 "stock": 1,
 "pool": "152654502_15383076",
-"gunduz": 17870
+"gunduz": 22250
 },
 {
 "sku": "141060371_15383076",
@@ -2372,10 +2372,10 @@
 "model": "Bioderma Sensibio H2O Micellar Water 500 мл мицеллярная вода 500 мл",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9200,
+"night": 9297,
 "stock": 9,
 "pool": "21900212_15383076",
-"gunduz": 9200
+"gunduz": 9297
 },
 {
 "sku": "146453608_15383076",
@@ -2470,10 +2470,10 @@
 "model": "Bioderma Sensibio H2O eye мицелярная вода 125 мл",
 "brand": "Bioderma",
 "day": 8700,
-"night": 7600,
+"night": 8650,
 "stock": 1,
 "pool": "116776903_15383076",
-"gunduz": 7600
+"gunduz": 8650
 },
 {
 "sku": "168937925_15383076",
@@ -2507,10 +2507,10 @@
 "model": "Bioderma лосьон Sebium Lotion Rebalancing Water 200 мл",
 "brand": "bioderma",
 "day": 16900,
-"night": 14100,
+"night": 15940,
 "stock": 19,
 "pool": "17700783_659590",
-"gunduz": 14100
+"gunduz": 15940
 },
 {
 "sku": "169415444_15383076",
@@ -2639,9 +2639,8 @@
 "model": "Institut Esthederm крем Lift Repair Absolute Smoothing Cream для лица 50 мл",
 "brand": "Institut Esthederm",
 "day": 24900,
-"night": 20730,
-"stock": 0,
-"gunduz": 20730
+"night": 24900,
+"stock": 0
 },
 {
 "sku": "116667671_15383076",
@@ -2721,18 +2720,17 @@
 "model": "Institut Esthederm Gentle Deep Pore Cleanser крем 75 мл",
 "brand": "Institut Esthederm",
 "day": 8700,
-"night": 7600,
+"night": 8650,
 "stock": 1,
-"gunduz": 7600
+"gunduz": 8650
 },
 {
 "sku": "118002366_15383076",
 "model": "Institut Esthederm OSMO MAXI DEMAQ HYDRA 400ML молочко 400 мл",
 "brand": "Institut Esthederm",
 "day": 21800,
-"night": 19130,
-"stock": 0,
-"gunduz": 19130
+"night": 21800,
+"stock": 0
 },
 {
 "sku": "117134933_15383076",
@@ -2790,10 +2788,10 @@
 "model": "Bioderma флюид Photoderm Max SPF100 Cолнцезащитный для лица 40 мл",
 "brand": "Bioderma",
 "day": 12900,
-"night": 11300,
+"night": 12850,
 "stock": 0,
 "pool": "17600362_15383076",
-"gunduz": 11300
+"gunduz": 12850
 },
 {
 "sku": "119283744_15383076",
