@@ -46,16 +46,16 @@
 "model": "Bioderma бальзам Atoderm Intensive для лица и тела 200 мл",
 "brand": "bioderma",
 "day": 15400,
-"night": 14950,
+"night": 14661,
 "stock": 14,
-"gunduz": 14950
+"gunduz": 14661
 },
 {
 "sku": "117989936_150994028",
 "model": "Bioderma крем ABCDerm Babysquam для лица 40 мл",
 "brand": "Bioderma",
 "day": 9400,
-"night": 8090,
+"night": 9350,
 "stock": 2
 },
 {
@@ -814,9 +814,9 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9480,
+"night": 11011,
 "stock": 4,
-"gunduz": 9480
+"gunduz": 11011
 },
 {
 "sku": "17600922_15383076",
@@ -930,7 +930,7 @@
 "model": "Bioderma крем Hydrabio Riche для лица 40 мл",
 "brand": "Bioderma",
 "day": 15400,
-"night": 13050,
+"night": 14139,
 "stock": 4
 },
 {
@@ -1735,9 +1735,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9400,
+"night": 9349,
 "stock": 4,
-"pool": "104596412_814862873"
+"pool": "104596412_814862873",
+"gunduz": 9349
 },
 {
 "sku": "17600094_15383076",
@@ -3508,8 +3509,9 @@
 "model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 15900,
-"stock": 2
+"night": 15851,
+"stock": 2,
+"gunduz": 15851
 },
 {
 "sku": "119715901_15383076",
