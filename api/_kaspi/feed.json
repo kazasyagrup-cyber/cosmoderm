@@ -46,7 +46,8 @@
 "brand": "bioderma",
 "day": 15400,
 "night": 15150,
-"stock": 14
+"stock": 14,
+"gunduz": 15150
 },
 {
 "sku": "117989936_150994028",
@@ -555,7 +556,8 @@
 "brand": "bioderma",
 "day": 14800,
 "night": 12630,
-"stock": 18
+"stock": 18,
+"gunduz": 12630
 },
 {
 "sku": "186622",
@@ -752,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 4920,
+"night": 6350,
 "stock": 4,
-"gunduz": 4920
+"gunduz": 6350
 },
 {
 "sku": "118011082_15383076",
@@ -805,7 +807,7 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 11350,
+"night": 11400,
 "stock": 4
 },
 {
@@ -1480,7 +1482,8 @@
 "brand": "Bioderma",
 "day": 16000,
 "night": 13470,
-"stock": 4
+"stock": 4,
+"gunduz": 13470
 },
 {
 "sku": "102400298_15383076",
