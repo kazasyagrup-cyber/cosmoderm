@@ -383,10 +383,10 @@
 "model": "Bioderma крем Photoderm Spot-Age SPF50 для лица 40 мл",
 "brand": "bioderma",
 "day": 13900,
-"night": 12000,
+"night": 13750,
 "stock": 1,
 "pool": "117992665_780138579",
-"gunduz": 12000
+"gunduz": 13750
 },
 {
 "sku": "117085707_15383076",
@@ -715,10 +715,10 @@
 "model": "Bioderma гель Sensibio Eye для области вокруг глаз 15 мл",
 "brand": "bioderma",
 "day": 8400,
-"night": 7390,
+"night": 8350,
 "stock": 4,
 "pool": "132481168_343538194",
-"gunduz": 7390
+"gunduz": 8350
 },
 {
 "sku": "141071973_15383076",
@@ -1455,7 +1455,7 @@
 "model": "Bioderma Sensibio H2O мицеллярная вода 500 мл",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9200,
+"night": 9920,
 "stock": 9
 },
 {
@@ -1596,10 +1596,10 @@
 "model": "Bioderma Atoderm крем для лица 200 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 7730,
+"night": 8850,
 "stock": 14,
 "pool": "182626",
-"gunduz": 7730
+"gunduz": 8850
 },
 {
 "sku": "143144511_15383076",
@@ -1743,10 +1743,10 @@
 "model": "Bioderma Sensibio Riche Насыщенный успокаивающий крем для сухой и чувствительной кожи 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 8090,
+"night": 9310,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 8090
+"gunduz": 9310
 },
 {
 "sku": "17600088_15383076",
