@@ -311,7 +311,7 @@
 "model": "Bioderma Atoderm Ultra-Gentle гель 1000",
 "brand": "bioderma",
 "day": 18400,
-"night": 17994,
+"night": 17943,
 "stock": 4
 },
 {
@@ -373,7 +373,7 @@
 "model": "Bioderma крем PHOTODERM Spot Age для лица 40 мл",
 "brand": "bioderma",
 "day": 13900,
-"night": 13696,
+"night": 13645,
 "stock": 1
 },
 {
@@ -637,7 +637,7 @@
 "model": "Bioderma Sensibio H2O мицеллярная вода 850 мл",
 "brand": "bioderma",
 "day": 15000,
-"night": 13383,
+"night": 13332,
 "stock": 4
 },
 {
@@ -685,7 +685,7 @@
 "model": "Bioderma Atoderm intensive foaming gel гель 1000",
 "brand": "bioderma",
 "day": 17400,
-"night": 16613,
+"night": 16715,
 "stock": 4
 },
 {
@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 4920,
+"night": 6350,
 "stock": 4,
-"gunduz": 4920
+"gunduz": 6350
 },
 {
 "sku": "118011082_15383076",
@@ -1139,7 +1139,7 @@
 "model": "Bioderma Node K кератолитический при псориазе шампунь 150 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9940,
+"night": 9889,
 "stock": 2
 },
 {
@@ -1414,7 +1414,7 @@
 "model": "Bioderma Sensibio гель 500 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 15691,
+"night": 13515,
 "stock": 23,
 "pool": "145209260_15383076"
 },
@@ -2188,10 +2188,10 @@
 "model": "Bioderma Sebium H2O для чувствительной кожи мицеллярная вода 250 мл",
 "brand": "Bioderma",
 "day": 7900,
-"night": 7187,
+"night": 7136,
 "stock": 4,
 "pool": "21900307_15383076",
-"gunduz": 7187
+"gunduz": 7136
 },
 {
 "sku": "143144860_15383076",
@@ -3502,7 +3502,7 @@
 "model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 14850,
+"night": 14799,
 "stock": 2,
 "pool": "169409084_15383076"
 },
