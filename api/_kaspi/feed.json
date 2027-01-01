@@ -133,7 +133,7 @@
 "model": "Bioderma Node DS+ для лечения шампунь 125 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 8696,
+"night": 8645,
 "stock": 29
 },
 {
@@ -311,7 +311,7 @@
 "model": "Bioderma Atoderm Ultra-Gentle гель 1000",
 "brand": "bioderma",
 "day": 18400,
-"night": 18096,
+"night": 18045,
 "stock": 4
 },
 {
@@ -373,7 +373,7 @@
 "model": "Bioderma крем PHOTODERM Spot Age для лица 40 мл",
 "brand": "bioderma",
 "day": 13900,
-"night": 13798,
+"night": 13747,
 "stock": 1
 },
 {
@@ -391,10 +391,10 @@
 "model": "Bioderma крем Photoderm Spot-Age invisible SPF 50+ для лица, для зоны декольте 40 мл",
 "brand": "bioderma",
 "day": 13900,
-"night": 13648,
+"night": 13597,
 "stock": 1,
 "pool": "117992665_780138579",
-"gunduz": 13648
+"gunduz": 13597
 },
 {
 "sku": "153681897_147856586",
@@ -637,7 +637,7 @@
 "model": "Bioderma Sensibio H2O мицеллярная вода 850 мл",
 "brand": "bioderma",
 "day": 15000,
-"night": 13536,
+"night": 13485,
 "stock": 4
 },
 {
@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 6350,
+"night": 4920,
 "stock": 4,
-"gunduz": 6350
+"gunduz": 4920
 },
 {
 "sku": "118011082_15383076",
@@ -963,7 +963,7 @@
 "model": "Bioderma Hydrabio H2O 500 мл мицеллярная вода",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9940,
+"night": 9938,
 "stock": 4
 },
 {
@@ -1139,7 +1139,7 @@
 "model": "Bioderma Node K кератолитический при псориазе шампунь 150 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9786,
+"night": 9735,
 "stock": 2
 },
 {
@@ -1727,10 +1727,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9094,
+"night": 9043,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9094
+"gunduz": 9043
 },
 {
 "sku": "17600094_15383076",
@@ -1867,7 +1867,7 @@
 "model": "Bioderma сыворотка Sensibio AR+ BI сыворотка для лица 30 мл",
 "brand": "bioderma",
 "day": 17900,
-"night": 17129,
+"night": 15225,
 "stock": 4,
 "pool": "131512476_861368864"
 },
@@ -3504,7 +3504,7 @@
 "model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 14696,
+"night": 14645,
 "stock": 2,
 "pool": "169409084_15383076"
 },
