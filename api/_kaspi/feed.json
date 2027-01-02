@@ -45,9 +45,9 @@
 "model": "Bioderma бальзам Atoderm Intensive для лица и тела 200 мл",
 "brand": "bioderma",
 "day": 15400,
-"night": 14729,
+"night": 14661,
 "stock": 14,
-"gunduz": 14729
+"gunduz": 14661
 },
 {
 "sku": "117989936_150994028",
@@ -79,7 +79,7 @@
 "model": "Bioderma Sensibio DS+ Gel Мусс гель 200 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 11850,
+"night": 11450,
 "stock": 4
 },
 {
@@ -329,7 +329,7 @@
 "model": "Bioderma сыворотка Hydrabio Hyalu+ для лица 30 мл",
 "brand": "bioderma",
 "day": 17900,
-"night": 17128,
+"night": 15950,
 "stock": 4
 },
 {
@@ -529,9 +529,9 @@
 "model": "Bioderma atoderm масло для тела 500 мл",
 "brand": "bioderma",
 "day": 16400,
-"night": 16250,
+"night": 15950,
 "stock": 4,
-"gunduz": 16250
+"gunduz": 15950
 },
 {
 "sku": "138744763_15383076",
@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 6350,
+"night": 4920,
 "stock": 4,
-"gunduz": 6350
+"gunduz": 4920
 },
 {
 "sku": "118011082_15383076",
@@ -808,8 +808,9 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 11400,
-"stock": 4
+"night": 11249,
+"stock": 4,
+"gunduz": 11249
 },
 {
 "sku": "17600922_15383076",
@@ -1727,10 +1728,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9298,
+"night": 9247,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9298
+"gunduz": 9247
 },
 {
 "sku": "17600094_15383076",
@@ -1953,7 +1954,7 @@
 "model": "Bioderma Atoderm гель 500 мл",
 "brand": "Bioderma",
 "day": 12400,
-"night": 11350,
+"night": 10950,
 "stock": 4,
 "pool": "150575248_15383076"
 },
