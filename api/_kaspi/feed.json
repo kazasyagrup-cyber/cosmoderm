@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 6350,
+"night": 4920,
 "stock": 4,
-"gunduz": 6350
+"gunduz": 4920
 },
 {
 "sku": "118011082_15383076",
@@ -817,7 +817,7 @@
 "model": "Bioderma Atoderm mains & ongles крем для рук 50 мл",
 "brand": "Bioderma",
 "day": 4400,
-"night": 3660,
+"night": 4192,
 "stock": 4
 },
 {
