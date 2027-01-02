@@ -354,10 +354,10 @@
 "model": "Bioderma крем Photoderm Nude Touch SPF 50+ Claire Cолнцезащитный для лица 40 мл",
 "brand": "bioderma",
 "day": 13400,
-"night": 13150,
+"night": 13100,
 "stock": 1,
 "pool": "117085705_146480592",
-"gunduz": 13150
+"gunduz": 13100
 },
 {
 "sku": "142799732_15383076",
@@ -521,7 +521,7 @@
 "model": "Bioderma крем Atoderm Intensive для области вокруг глаз 100 мл",
 "brand": "bioderma",
 "day": 12400,
-"night": 10960,
+"night": 11950,
 "stock": 9
 },
 {
@@ -637,7 +637,7 @@
 "model": "Bioderma Sensibio H2O мицеллярная вода 850 мл",
 "brand": "bioderma",
 "day": 15000,
-"night": 13069,
+"night": 13067,
 "stock": 4
 },
 {
@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 4920,
+"night": 6350,
 "stock": 4,
-"gunduz": 4920
+"gunduz": 6350
 },
 {
 "sku": "118011082_15383076",
@@ -964,7 +964,7 @@
 "model": "Bioderma Hydrabio H2O 500 мл мицеллярная вода",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9922,
+"night": 9920,
 "stock": 4
 },
 {
@@ -1526,10 +1526,10 @@
 "model": "Bioderma крем Sensibio Ds+ Soothing Purifying Cream Sensitive Skin для лица 40 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 8840,
+"night": 8790,
 "stock": 4,
 "pool": "17600092_15383076",
-"gunduz": 8840
+"gunduz": 8790
 },
 {
 "sku": "143137986_15383076",
@@ -1671,10 +1671,10 @@
 "model": "Bioderma Sebium Actif гель 200 мл",
 "brand": "bioderma",
 "day": 11900,
-"night": 11750,
+"night": 11700,
 "stock": 4,
 "pool": "101924457_597309",
-"gunduz": 11750
+"gunduz": 11700
 },
 {
 "sku": "116751716_15383076",
@@ -1728,10 +1728,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 8992,
+"night": 8971,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 8992
+"gunduz": 8971
 },
 {
 "sku": "17600094_15383076",
@@ -1756,10 +1756,10 @@
 "model": "Bioderma крем Hydrabio для лица 50 мл",
 "brand": "bioderma",
 "day": 15400,
-"night": 13950,
+"night": 13849,
 "stock": 28,
 "pool": "17600051_15383076",
-"gunduz": 13950
+"gunduz": 13849
 },
 {
 "sku": "141098324_15383076",
@@ -1935,10 +1935,9 @@
 "model": "Bioderma бальзам Atoderm 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 6098,
+"night": 6400,
 "stock": 4,
-"pool": "102415463_15383076",
-"gunduz": 6098
+"pool": "102415463_15383076"
 },
 {
 "sku": "100057262_15383076",
@@ -2068,10 +2067,10 @@
 "model": "Bioderma Hydrabio H2O мицеллярная вода 500 мл",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9299,
+"night": 10950,
 "stock": 4,
 "pool": "21900214_15383076",
-"gunduz": 9299
+"gunduz": 10950
 },
 {
 "sku": "143144538_15383076",
