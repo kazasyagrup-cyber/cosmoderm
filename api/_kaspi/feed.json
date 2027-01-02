@@ -28,7 +28,7 @@
 "model": "Bioderma ABCDERM Интенсив крем для тела 75 г",
 "brand": "Bioderma",
 "day": 9400,
-"night": 9196,
+"night": 9145,
 "stock": 2
 },
 {
@@ -133,7 +133,7 @@
 "model": "Bioderma Node DS+ для лечения шампунь 125 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 8696,
+"night": 8645,
 "stock": 29
 },
 {
@@ -637,7 +637,7 @@
 "model": "Bioderma Sensibio H2O мицеллярная вода 850 мл",
 "brand": "bioderma",
 "day": 15000,
-"night": 12863,
+"night": 12812,
 "stock": 4
 },
 {
@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 6350,
+"night": 4920,
 "stock": 4,
-"gunduz": 6350
+"gunduz": 4920
 },
 {
 "sku": "118011082_15383076",
@@ -825,7 +825,7 @@
 "model": "Bioderma крем Atoderm Nutritive для лица 40 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 6301,
+"night": 6093,
 "stock": 2
 },
 {
@@ -1140,7 +1140,7 @@
 "model": "Bioderma Node K кератолитический при псориазе шампунь 150 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9735,
+"night": 9684,
 "stock": 2
 },
 {
@@ -3506,7 +3506,7 @@
 "model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 14645,
+"night": 14594,
 "stock": 2,
 "pool": "169409084_15383076"
 },
