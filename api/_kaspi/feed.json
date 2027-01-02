@@ -28,7 +28,7 @@
 "model": "Bioderma ABCDERM Интенсив крем для тела 75 г",
 "brand": "Bioderma",
 "day": 9400,
-"night": 9145,
+"night": 9094,
 "stock": 2
 },
 {
@@ -45,9 +45,9 @@
 "model": "Bioderma бальзам Atoderm Intensive для лица и тела 200 мл",
 "brand": "bioderma",
 "day": 15400,
-"night": 14661,
+"night": 14729,
 "stock": 14,
-"gunduz": 14661
+"gunduz": 14729
 },
 {
 "sku": "117989936_150994028",
@@ -133,7 +133,7 @@
 "model": "Bioderma Node DS+ для лечения шампунь 125 мл",
 "brand": "bioderma",
 "day": 8900,
-"night": 8645,
+"night": 8594,
 "stock": 29
 },
 {
@@ -311,7 +311,7 @@
 "model": "Bioderma Atoderm Ultra-Gentle гель 1000",
 "brand": "bioderma",
 "day": 18400,
-"night": 18096,
+"night": 18045,
 "stock": 4
 },
 {
@@ -373,7 +373,7 @@
 "model": "Bioderma крем PHOTODERM Spot Age для лица 40 мл",
 "brand": "bioderma",
 "day": 13900,
-"night": 13798,
+"night": 13747,
 "stock": 1
 },
 {
@@ -637,7 +637,7 @@
 "model": "Bioderma Sensibio H2O мицеллярная вода 850 мл",
 "brand": "bioderma",
 "day": 15000,
-"night": 12812,
+"night": 12770,
 "stock": 4
 },
 {
@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 4920,
+"night": 6350,
 "stock": 4,
-"gunduz": 4920
+"gunduz": 6350
 },
 {
 "sku": "118011082_15383076",
@@ -964,7 +964,7 @@
 "model": "Bioderma Hydrabio H2O 500 мл мицеллярная вода",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9918,
+"night": 9916,
 "stock": 4
 },
 {
@@ -1140,7 +1140,7 @@
 "model": "Bioderma Node K кератолитический при псориазе шампунь 150 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9684,
+"night": 9680,
 "stock": 2
 },
 {
@@ -2598,7 +2598,7 @@
 "model": "Bioderma Sensibio AR+ Мицеллярный гель мицеллярный гель для снятия макияжа 250 мл",
 "brand": "Bioderma",
 "day": 10400,
-"night": 8780,
+"night": 9351,
 "stock": 0
 },
 {
@@ -3506,7 +3506,7 @@
 "model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 14594,
+"night": 14543,
 "stock": 2,
 "pool": "169409084_15383076"
 },
