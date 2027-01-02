@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 4920,
+"night": 6350,
 "stock": 4,
-"gunduz": 4920
+"gunduz": 6350
 },
 {
 "sku": "118011082_15383076",
@@ -1140,7 +1140,7 @@
 "model": "Bioderma Node K кератолитический при псориазе шампунь 150 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 9680,
+"night": 9939,
 "stock": 2
 },
 {
@@ -1728,10 +1728,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9094,
+"night": 9043,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9094
+"gunduz": 9043
 },
 {
 "sku": "17600094_15383076",
@@ -2191,10 +2191,10 @@
 "model": "Bioderma Sebium H2O для чувствительной кожи мицеллярная вода 250 мл",
 "brand": "Bioderma",
 "day": 7900,
-"night": 7040,
+"night": 7442,
 "stock": 4,
 "pool": "21900307_15383076",
-"gunduz": 7040
+"gunduz": 7442
 },
 {
 "sku": "143144860_15383076",
@@ -3506,7 +3506,7 @@
 "model": "Bioderma Photoderm Lait Ultra SPF50+ молочко 100 мл",
 "brand": "Bioderma",
 "day": 15900,
-"night": 14544,
+"night": 14849,
 "stock": 2,
 "pool": "169409084_15383076"
 },
