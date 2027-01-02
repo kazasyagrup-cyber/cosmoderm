@@ -209,7 +209,7 @@
 "model": "Bioderma крем Sensibio AR+ для кожи с покраснениями для лица 40 мл",
 "brand": "bioderma",
 "day": 11400,
-"night": 9671,
+"night": 11250,
 "stock": 29
 },
 {
@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 4920,
+"night": 6350,
 "stock": 4,
-"gunduz": 4920
+"gunduz": 6350
 },
 {
 "sku": "118011082_15383076",
@@ -964,7 +964,7 @@
 "model": "Bioderma Hydrabio H2O 500 мл мицеллярная вода",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9926,
+"night": 9924,
 "stock": 4
 },
 {
@@ -1728,10 +1728,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9145,
+"night": 9094,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9145
+"gunduz": 9094
 },
 {
 "sku": "17600094_15383076",
