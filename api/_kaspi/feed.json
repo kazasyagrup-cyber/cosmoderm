@@ -538,7 +538,7 @@
 "model": "Bioderma Atoderm Huile De Douche Масло косметическое для душа 500 ml масло 500 мл",
 "brand": "bioderma",
 "day": 16400,
-"night": 14434,
+"night": 16180,
 "stock": 4,
 "pool": "137699418_893299201"
 },
@@ -685,7 +685,7 @@
 "model": "Bioderma Atoderm intensive foaming gel гель 1000",
 "brand": "bioderma",
 "day": 17400,
-"night": 16715,
+"night": 15161,
 "stock": 4
 },
 {
@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 6350,
+"night": 4920,
 "stock": 4,
-"gunduz": 6350
+"gunduz": 4920
 },
 {
 "sku": "118011082_15383076",
@@ -833,7 +833,7 @@
 "model": "Bioderma бальзам Atoderm Stick Levres 4 г",
 "brand": "Bioderma",
 "day": 5400,
-"night": 4838,
+"night": 4850,
 "stock": 4
 },
 {
@@ -1728,10 +1728,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9196,
+"night": 9145,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9196
+"gunduz": 9145
 },
 {
 "sku": "17600094_15383076",
@@ -1775,9 +1775,10 @@
 "model": "Bioderma крем-гель Hydrabio для лица 40 мл",
 "brand": "bioderma",
 "day": 14800,
-"night": 14800,
+"night": 12850,
 "stock": 18,
-"pool": "17600052_15383076"
+"pool": "17600052_15383076",
+"gunduz": 12850
 },
 {
 "sku": "141098337_15383076",
@@ -2067,10 +2068,10 @@
 "model": "Bioderma Hydrabio H2O мицеллярная вода 500 мл",
 "brand": "Bioderma",
 "day": 11000,
-"night": 10950,
+"night": 9299,
 "stock": 4,
 "pool": "21900214_15383076",
-"gunduz": 10950
+"gunduz": 9299
 },
 {
 "sku": "143144538_15383076",
