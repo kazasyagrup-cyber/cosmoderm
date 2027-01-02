@@ -637,7 +637,7 @@
 "model": "Bioderma Sensibio H2O мицеллярная вода 850 мл",
 "brand": "bioderma",
 "day": 15000,
-"night": 13073,
+"night": 13071,
 "stock": 4
 },
 {
@@ -754,9 +754,9 @@
 "model": "Bioderma бальзам Atoderm Restorative 15 мл",
 "brand": "Bioderma",
 "day": 6400,
-"night": 4920,
+"night": 6350,
 "stock": 4,
-"gunduz": 4920
+"gunduz": 6350
 },
 {
 "sku": "118011082_15383076",
@@ -808,9 +808,9 @@
 "model": "Bioderma Atoderm Intensive гель 500 мл",
 "brand": "Bioderma",
 "day": 11400,
-"night": 11249,
+"night": 11245,
 "stock": 4,
-"gunduz": 11249
+"gunduz": 11245
 },
 {
 "sku": "17600922_15383076",
@@ -964,7 +964,7 @@
 "model": "Bioderma Hydrabio H2O 500 мл мицеллярная вода",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9928,
+"night": 9926,
 "stock": 4
 },
 {
@@ -1728,10 +1728,10 @@
 "model": "Bioderma крем Sensibio Defensive Rich, активный успокаивающий крем, 40 мл для лица 40 мл",
 "brand": "bioderma",
 "day": 9400,
-"night": 9247,
+"night": 9196,
 "stock": 4,
 "pool": "104596412_814862873",
-"gunduz": 9247
+"gunduz": 9196
 },
 {
 "sku": "17600094_15383076",
@@ -2067,10 +2067,10 @@
 "model": "Bioderma Hydrabio H2O мицеллярная вода 500 мл",
 "brand": "Bioderma",
 "day": 11000,
-"night": 9299,
+"night": 10950,
 "stock": 4,
 "pool": "21900214_15383076",
-"gunduz": 9299
+"gunduz": 10950
 },
 {
 "sku": "143144538_15383076",
